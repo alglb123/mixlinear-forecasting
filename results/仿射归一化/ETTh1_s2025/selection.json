@@ -1,0 +1,47 @@
+{
+  "val_mse": {
+    "0.0": 0.343877791447624,
+    "0.25": 0.3438965147171309,
+    "0.5": 0.3439455154716187,
+    "1.0": 0.34413434943553756
+  },
+  "selected_lambda": 0.0,
+  "beta_over_gamma_train": [
+    -0.00023915631267813447,
+    0.0054415321053733435,
+    -0.0004463976941929394,
+    0.005764237974483535,
+    0.006670271046881309,
+    -0.0038437005782896503,
+    0.010537441593295395
+  ],
+  "beta_over_gamma_selected": [
+    -0.0,
+    0.0,
+    -0.0,
+    0.0,
+    0.0,
+    -0.0,
+    0.0
+  ],
+  "fallback_channels": [],
+  "train_mse_gate": 0.3833036279898838,
+  "train_mse_full": 0.3829116429150079,
+  "train_design_mean_square": [
+    39.14752677763373,
+    15.523983463972128,
+    40.35220924451776,
+    14.026828715832126,
+    19.60595651174323,
+    11.730173373026846,
+    6.864914762052214
+  ],
+  "config_sha256": "fdf776bf6cac1841847d98c258d7ff87db9fba4d8eb51d9158f2b8ce90bfedc8",
+  "data_sha256": "f18de3ad269cef59bb07b5438d79bb3042d3be49bdeecf01c1cd6d29695ee066",
+  "gate_sha256": "b662ef88537598855f25af36839e016cc8070a8bb25fb5ffa0838c369a24d98d",
+  "backbone_sha256": "acc10546c146e4dea903d8932c52d1adc6dffbe23fc337ce5cd8cd1ae753ccd8",
+  "gate_checkpoint": "results/\u6539\u8fdb\u95e8\u63a7/joint/ETTh1_s2025/table.pt",
+  "backbone": "confirm_ETTh1_MixLinear_96_s2025",
+  "gate_family": "table",
+  "epsilon": 1e-05
+}

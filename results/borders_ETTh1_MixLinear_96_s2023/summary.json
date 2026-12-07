@@ -1,0 +1,79 @@
+{
+  "config": {
+    "protocol": "comparison",
+    "dataset": "ETTh1",
+    "model": "MixLinear",
+    "horizon": 96,
+    "ett_boundaries": "official",
+    "seed": 2023,
+    "threads": 2,
+    "epochs": 30,
+    "train_fraction": 1.0,
+    "alpha": 0.95,
+    "lpf": 1,
+    "period": 24,
+    "lr": 0.03,
+    "lookback": 336,
+    "batch": 128,
+    "patience": 10
+  },
+  "borders": [
+    8640,
+    11520,
+    14400
+  ],
+  "origin_counts": [
+    8209,
+    2785,
+    2785
+  ],
+  "train_origins_per_epoch": 8192,
+  "columns": [
+    "HUFL",
+    "HULL",
+    "MUFL",
+    "MULL",
+    "LUFL",
+    "LULL",
+    "OT"
+  ],
+  "data_sha256": "f18de3ad269cef59bb07b5438d79bb3042d3be49bdeecf01c1cd6d29695ee066",
+  "parameters": {
+    "numel": 51,
+    "real_scalars": 61,
+    "weight_bytes": 244
+  },
+  "environment": {
+    "torch": "2.14.1",
+    "numpy": "2.5.4",
+    "python": "3.12.16",
+    "machine": "arm64",
+    "device": "cpu"
+  },
+  "epochs_run": 19,
+  "best_epoch": 9,
+  "best_val_mse": 0.7268485193683861,
+  "test": {
+    "mse": 0.40132987140813353,
+    "mae": 0.4131893238633508,
+    "channel_mse": [
+      0.8540241989441674,
+      0.22291180396753618,
+      0.8873992859751453,
+      0.17784218186882494,
+      0.4917092619482122,
+      0.1192096461352438,
+      0.05621272101780514
+    ],
+    "channel_mae": [
+      0.6406825560150027,
+      0.3516314858325289,
+      0.6453245069738883,
+      0.30528762026107514,
+      0.5010204473319041,
+      0.26728136270170944,
+      0.1810972879273468
+    ]
+  },
+  "elapsed_seconds": 17.67
+}

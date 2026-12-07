@@ -1,0 +1,67 @@
+{
+  "config": {
+    "protocol": "comparison",
+    "dataset": "Weather",
+    "model": "MixLinear",
+    "horizon": 96,
+    "ett_boundaries": null,
+    "seed": 2023,
+    "threads": 2,
+    "epochs": 30,
+    "train_fraction": 1.0,
+    "alpha": 1.0,
+    "lpf": 1,
+    "period": 4,
+    "lr": 0.02,
+    "lookback": 336,
+    "batch": 64,
+    "patience": 10
+  },
+  "borders": [
+    36887,
+    42157,
+    52696
+  ],
+  "origin_counts": [
+    36456,
+    5175,
+    10444
+  ],
+  "train_origins_per_epoch": 36416,
+  "columns": [
+    "p (mbar)",
+    "T (degC)",
+    "Tpot (K)",
+    "Tdew (degC)",
+    "rh (%)",
+    "VPmax (mbar)",
+    "VPact (mbar)",
+    "VPdef (mbar)",
+    "sh (g/kg)",
+    "H2OC (mmol/mol)",
+    "rho (g/m**3)",
+    "wv (m/s)",
+    "max. wv (m/s)",
+    "wd (deg)",
+    "rain (mm)",
+    "raining (s)",
+    "SWDR (W/m\ufffd)",
+    "PAR (\ufffdmol/m\ufffd/s)",
+    "max. PAR (\ufffdmol/m\ufffd/s)",
+    "Tlog (degC)",
+    "OT"
+  ],
+  "data_sha256": "34ee981d07313e51da2a50bb600072c8ae4a69cb4b0651f4cb93a069d7a2ba63",
+  "parameters": {
+    "numel": 155,
+    "real_scalars": 205,
+    "weight_bytes": 820
+  },
+  "environment": {
+    "torch": "2.14.1",
+    "numpy": "2.5.4",
+    "python": "3.12.16",
+    "machine": "arm64",
+    "device": "cpu"
+  }
+}

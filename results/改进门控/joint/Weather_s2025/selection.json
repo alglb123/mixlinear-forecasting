@@ -1,0 +1,9 @@
+{
+  "compact_family": "additive",
+  "val_mse": {
+    "previous_table": 0.41754228530825754,
+    "table": 0.4119102118677981,
+    "additive": 0.41329130214338744
+  },
+  "winner": "table"
+}

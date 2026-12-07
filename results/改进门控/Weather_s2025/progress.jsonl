@@ -1,0 +1,9 @@
+{"stage": "train gate features", "local_time": "2026-12-07 14:51:40", "train_origins": 36456}
+{"stage": "fitted", "local_time": "2026-12-07 14:51:49", "family": "additive", "train_mse": 0.44762727600495644, "steps": 43, "closure_evaluations": 46, "fit_seconds": 0.01}
+{"stage": "fitted", "local_time": "2026-12-07 14:51:49", "family": "drift", "train_mse": 0.4475282534490578, "steps": 34, "closure_evaluations": 38, "fit_seconds": 0.41}
+{"stage": "fitted", "local_time": "2026-12-07 14:51:50", "family": "peak", "train_mse": 0.44754455408672605, "steps": 34, "closure_evaluations": 39, "fit_seconds": 0.41}
+{"stage": "fitted", "local_time": "2026-12-07 14:51:50", "family": "both", "train_mse": 0.4474164379870943, "steps": 35, "closure_evaluations": 37, "fit_seconds": 0.46}
+{"stage": "fitted", "local_time": "2026-12-07 14:51:50", "family": "permuted", "train_mse": 0.4476260335389551, "steps": 25, "closure_evaluations": 28, "fit_seconds": 0.34}
+{"stage": "fitted", "local_time": "2026-12-07 14:51:51", "family": "table_both", "train_mse": 0.44441696978218537, "steps": 50, "closure_evaluations": 54, "fit_seconds": 0.66}
+{"stage": "locked validation choice", "local_time": "2026-12-07 14:51:53", "family": "previous_table"}
+{"stage": "completed", "local_time": "2026-12-07 14:51:55", "test_mse": 0.1680681103416263}

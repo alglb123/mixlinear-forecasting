@@ -1,0 +1,9 @@
+{
+  "compact_family": "drift",
+  "val_mse": {
+    "previous_table": 0.3400286194354169,
+    "table": 0.33767892987802456,
+    "drift": 0.33689758158637695
+  },
+  "winner": "drift"
+}

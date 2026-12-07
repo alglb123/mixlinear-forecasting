@@ -1,0 +1,15 @@
+{"family": "table", "epoch": 0, "local_time": "2026-12-07 15:21:57", "train_mse": null, "val_mse": 0.417645539984457}
+{"family": "table", "epoch": 1, "local_time": "2026-12-07 15:22:20", "train_mse": 0.4419717050447196, "val_mse": 0.41391417097787936}
+{"family": "table", "epoch": 2, "local_time": "2026-12-07 15:22:44", "train_mse": 0.4397942863522598, "val_mse": 0.4119102118677981}
+{"family": "table", "epoch": 3, "local_time": "2026-12-07 15:23:08", "train_mse": 0.4404183634555193, "val_mse": 0.41350262176115565}
+{"family": "table", "epoch": 4, "local_time": "2026-12-07 15:23:32", "train_mse": 0.44032029511639437, "val_mse": 0.41279404030891004}
+{"family": "table", "epoch": 5, "local_time": "2026-12-07 15:23:57", "train_mse": 0.4402160190163681, "val_mse": 0.41255916125159503}
+{"family": "additive", "epoch": 0, "local_time": "2026-12-07 15:23:58", "train_mse": null, "val_mse": 0.42181260722752423}
+{"family": "additive", "epoch": 1, "local_time": "2026-12-07 15:24:24", "train_mse": 0.4449635974814058, "val_mse": 0.4171456142199099}
+{"family": "additive", "epoch": 2, "local_time": "2026-12-07 15:24:49", "train_mse": 0.4426663684247877, "val_mse": 0.41511929097098516}
+{"family": "additive", "epoch": 3, "local_time": "2026-12-07 15:25:16", "train_mse": 0.44315965099158733, "val_mse": 0.4161896165906694}
+{"family": "additive", "epoch": 4, "local_time": "2026-12-07 15:25:41", "train_mse": 0.44293950998301246, "val_mse": 0.415403596236309}
+{"family": "additive", "epoch": 5, "local_time": "2026-12-07 15:26:07", "train_mse": 0.4427393817576876, "val_mse": 0.4148984033826223}
+{"family": "additive", "epoch": 6, "local_time": "2026-12-07 15:26:33", "train_mse": 0.44247860352791885, "val_mse": 0.4138370047995918}
+{"family": "additive", "epoch": 7, "local_time": "2026-12-07 15:26:59", "train_mse": 0.44244945486631043, "val_mse": 0.41396484007819134}
+{"family": "additive", "epoch": 8, "local_time": "2026-12-07 15:27:28", "train_mse": 0.4422542031180042, "val_mse": 0.41329130214338744}

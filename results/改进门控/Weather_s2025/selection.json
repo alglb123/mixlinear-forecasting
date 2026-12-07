@@ -1,0 +1,12 @@
+{
+  "validation_choice": "previous_table",
+  "val_mse": {
+    "previous_table": 0.41754228530825754,
+    "additive": 0.42181260722752423,
+    "drift": 0.4220802378080412,
+    "peak": 0.4222392749675395,
+    "both": 0.4226225083441353,
+    "permuted": 0.42177779737482196,
+    "table_both": 0.418569764698289
+  }
+}

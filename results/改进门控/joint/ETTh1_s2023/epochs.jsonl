@@ -1,0 +1,8 @@
+{"family": "table", "epoch": 0, "local_time": "2026-12-07 15:27:36", "train_mse": null, "val_mse": 0.3172710123188927}
+{"family": "table", "epoch": 1, "local_time": "2026-12-07 15:27:38", "train_mse": 0.3716403164051391, "val_mse": 0.3201309091489838}
+{"family": "table", "epoch": 2, "local_time": "2026-12-07 15:27:39", "train_mse": 0.37130388617515564, "val_mse": 0.3185570533415703}
+{"family": "table", "epoch": 3, "local_time": "2026-12-07 15:27:40", "train_mse": 0.3707889288991362, "val_mse": 0.32044715918060146}
+{"family": "drift", "epoch": 0, "local_time": "2026-12-07 15:27:40", "train_mse": null, "val_mse": 0.3171860211408067}
+{"family": "drift", "epoch": 1, "local_time": "2026-12-07 15:27:41", "train_mse": 0.37220352495109643, "val_mse": 0.3200056604907372}
+{"family": "drift", "epoch": 2, "local_time": "2026-12-07 15:27:42", "train_mse": 0.37189126047459276, "val_mse": 0.3178440176081445}
+{"family": "drift", "epoch": 3, "local_time": "2026-12-07 15:27:43", "train_mse": 0.37129750225570174, "val_mse": 0.3196967907598773}

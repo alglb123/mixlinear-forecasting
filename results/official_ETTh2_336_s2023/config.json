@@ -1,0 +1,52 @@
+{
+  "config": {
+    "protocol": "official",
+    "dataset": "ETTh2",
+    "model": "MixLinear",
+    "horizon": 336,
+    "seed": 2023,
+    "threads": 2,
+    "epochs": 30,
+    "train_fraction": 1.0,
+    "alpha": 0.01,
+    "lpf": 15,
+    "period": 24,
+    "lr": 0.02,
+    "lookback": 720,
+    "batch": 128,
+    "patience": 5
+  },
+  "borders": [
+    8640,
+    11520,
+    14400
+  ],
+  "origin_counts": [
+    7585,
+    2545,
+    2545
+  ],
+  "train_origins_per_epoch": 7552,
+  "columns": [
+    "HUFL",
+    "HULL",
+    "MUFL",
+    "MULL",
+    "LUFL",
+    "LULL",
+    "OT"
+  ],
+  "data_sha256": "a3dc2c597b9218c7ce1cd55eb77b283fd459a1d09d753063f944967dd6b9218b",
+  "parameters": {
+    "numel": 131,
+    "real_scalars": 189,
+    "weight_bytes": 756
+  },
+  "environment": {
+    "torch": "2.14.1",
+    "numpy": "2.5.4",
+    "python": "3.12.16",
+    "machine": "arm64",
+    "device": "cpu"
+  }
+}

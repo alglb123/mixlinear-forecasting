@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+/data/
+*.part
+*.bundle
+.env
+.env.*
+/.venv/
+/时序预测.docx

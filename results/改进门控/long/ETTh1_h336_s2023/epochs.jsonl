@@ -1,0 +1,4 @@
+{"family": "additive", "epoch": 0, "local_time": "2026-12-07 16:06:55", "train_mse": null, "val_mse": 1.2734883208212706}
+{"family": "additive", "epoch": 1, "local_time": "2026-12-07 16:06:56", "train_mse": 0.46433272135668785, "val_mse": 1.2820967744629472}
+{"family": "additive", "epoch": 2, "local_time": "2026-12-07 16:06:58", "train_mse": 0.46345673861174747, "val_mse": 1.2874214538019924}
+{"family": "additive", "epoch": 3, "local_time": "2026-12-07 16:06:59", "train_mse": 0.46299233210497887, "val_mse": 1.2956367342713542}

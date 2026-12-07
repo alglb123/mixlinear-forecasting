@@ -1,0 +1,11 @@
+/Users/gee/study/大三/人工智能物联网/upstream/mixlinear/models/MixLinear.py:36: UserWarning: Complex modules are a new feature under active development whose design may change, and some modules might not work as expected when using complex tensors as parameters or buffers. Please file an issue at https://github.com/pytorch/pytorch/issues/new?template=bug-report.yml if a complex module does not work as expected.
+  self.FLinear1 = nn.Linear(self.lpf, 2, bias=False).to(torch.cfloat)
+/Users/gee/study/大三/人工智能物联网/upstream/mixlinear/models/MixLinear.py:37: UserWarning: Complex modules are a new feature under active development whose design may change, and some modules might not work as expected when using complex tensors as parameters or buffers. Please file an issue at https://github.com/pytorch/pytorch/issues/new?template=bug-report.yml if a complex module does not work as expected.
+  self.FLinear2 = nn.Linear(2, self.seg_num_y, bias=False).to(torch.cfloat)
+/Users/gee/study/大三/人工智能物联网/upstream/mixlinear/models/MixLinear.py:75: UserWarning: Casting complex values to real discards the imaginary part (Triggered internally at /Users/runner/work/pytorch/pytorch/aten/src/ATen/native/Copy.cpp:308.)
+  x_rfft = torch.fft.ifft(x_fft, dim=3).float()
+backbone 24 0.171513441927534 0.262120164777291 1507.25
+/Users/gee/study/大三/人工智能物联网/upstream/mixlinear/models/MixLinear.py:36: UserWarning: Complex modules are a new feature under active development whose design may change, and some modules might not work as expected when using complex tensors as parameters or buffers. Please file an issue at https://github.com/pytorch/pytorch/issues/new?template=bug-report.yml if a complex module does not work as expected.
+  self.FLinear1 = nn.Linear(self.lpf, 2, bias=False).to(torch.cfloat)
+/Users/gee/study/大三/人工智能物联网/upstream/mixlinear/models/MixLinear.py:37: UserWarning: Complex modules are a new feature under active development whose design may change, and some modules might not work as expected when using complex tensors as parameters or buffers. Please file an issue at https://github.com/pytorch/pytorch/issues/new?template=bug-report.yml if a complex module does not work as expected.
+  self.FLinear2 = nn.Linear(2, self.seg_num_y, bias=False).to(torch.cfloat)

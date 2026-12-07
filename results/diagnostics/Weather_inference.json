@@ -1,0 +1,33 @@
+{
+  "diagnostic": "Weather_tuned.json",
+  "device": "cpu",
+  "threads": 1,
+  "runs": 300,
+  "warmup": 30,
+  "added_free_coefficients": 84,
+  "table_bytes": 336,
+  "expanded_alpha_bytes": 8064,
+  "probe_max_abs_error": 4.76837158203125e-07,
+  "timing": {
+    "1": {
+      "fixed": {
+        "p50_us": 180.0,
+        "p95_us": 186.7726
+      },
+      "four_quarters": {
+        "p50_us": 181.5,
+        "p95_us": 186.8149
+      }
+    },
+    "32": {
+      "fixed": {
+        "p50_us": 3501.0,
+        "p95_us": 3555.22295
+      },
+      "four_quarters": {
+        "p50_us": 3524.7915000000003,
+        "p95_us": 3580.4294999999997
+      }
+    }
+  }
+}
