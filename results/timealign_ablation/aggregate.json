@@ -1,0 +1,200 @@
+{
+  "ETTh1_H192": {
+    "base_mse": {
+      "n_seeds": 3,
+      "test_mse_mean": 0.5060832997185326,
+      "test_mae_mean": 0.5102258850217745
+    },
+    "rec_local": {
+      "n_seeds": 3,
+      "test_mse_mean": 0.5091911756384572,
+      "test_mae_mean": 0.5121713589122182
+    },
+    "timealign_full": {
+      "n_seeds": 3,
+      "test_mse_mean": 0.5113241079560685,
+      "test_mae_mean": 0.5135856073175927
+    },
+    "timealign_full_joint_gate": {
+      "n_seeds": 3,
+      "test_mse_mean": 0.4915653558904966,
+      "test_mae_mean": 0.5011761388360623
+    }
+  },
+  "ETTh1_H336": {
+    "base_mse": {
+      "n_seeds": 3,
+      "test_mse_mean": 0.5534684514950793,
+      "test_mae_mean": 0.538379181480595
+    },
+    "rec_local": {
+      "n_seeds": 3,
+      "test_mse_mean": 0.5533710094219163,
+      "test_mae_mean": 0.5382890124619413
+    },
+    "timealign_full": {
+      "n_seeds": 3,
+      "test_mse_mean": 0.5559639578746278,
+      "test_mae_mean": 0.5403322882670111
+    },
+    "timealign_full_joint_gate": {
+      "n_seeds": 3,
+      "test_mse_mean": 0.5447423930586918,
+      "test_mae_mean": 0.5334135257564303
+    }
+  },
+  "ETTh1_H96": {
+    "base_mse": {
+      "n_seeds": 3,
+      "test_mse_mean": 0.488727438380079,
+      "test_mae_mean": 0.4997748217922025
+    },
+    "rec_local": {
+      "n_seeds": 3,
+      "test_mse_mean": 0.4883711977204352,
+      "test_mae_mean": 0.499557591611111
+    },
+    "timealign_full": {
+      "n_seeds": 3,
+      "test_mse_mean": 0.48301785254902924,
+      "test_mae_mean": 0.4925295390343778
+    },
+    "timealign_full_joint_gate": {
+      "n_seeds": 3,
+      "test_mse_mean": 0.455718776316595,
+      "test_mae_mean": 0.47571573077142704
+    }
+  },
+  "ETTh2_H192": {
+    "base_mse": {
+      "n_seeds": 3,
+      "test_mse_mean": 0.2116248083487768,
+      "test_mae_mean": 0.3171481876540677
+    },
+    "rec_local": {
+      "n_seeds": 3,
+      "test_mse_mean": 0.2115507143367291,
+      "test_mae_mean": 0.3171001715655348
+    },
+    "timealign_full": {
+      "n_seeds": 3,
+      "test_mse_mean": 0.21606266885843373,
+      "test_mae_mean": 0.32118641306016626
+    },
+    "timealign_full_joint_gate": {
+      "n_seeds": 3,
+      "test_mse_mean": 0.21311694075978996,
+      "test_mae_mean": 0.3202146674128463
+    }
+  },
+  "ETTh2_H336": {
+    "base_mse": {
+      "n_seeds": 3,
+      "test_mse_mean": 0.24390221879769827,
+      "test_mae_mean": 0.34308117763572415
+    },
+    "rec_local": {
+      "n_seeds": 3,
+      "test_mse_mean": 0.24399839028557202,
+      "test_mae_mean": 0.3431721023596222
+    },
+    "timealign_full": {
+      "n_seeds": 3,
+      "test_mse_mean": 0.24415285580571774,
+      "test_mae_mean": 0.34345699463106166
+    },
+    "timealign_full_joint_gate": {
+      "n_seeds": 3,
+      "test_mse_mean": 0.2469216290696703,
+      "test_mae_mean": 0.3464803869342517
+    }
+  },
+  "ETTh2_H96": {
+    "base_mse": {
+      "n_seeds": 3,
+      "test_mse_mean": 0.1866611637779597,
+      "test_mae_mean": 0.2995948122594147
+    },
+    "rec_local": {
+      "n_seeds": 3,
+      "test_mse_mean": 0.18665645067549608,
+      "test_mae_mean": 0.2995845150721828
+    },
+    "timealign_full": {
+      "n_seeds": 3,
+      "test_mse_mean": 0.18606106195414462,
+      "test_mae_mean": 0.2992646972002075
+    },
+    "timealign_full_joint_gate": {
+      "n_seeds": 3,
+      "test_mse_mean": 0.18250736141804388,
+      "test_mae_mean": 0.2968045260767755
+    }
+  },
+  "Weather_H192": {
+    "base_mse": {
+      "n_seeds": 1,
+      "test_mse_mean": 0.22568259437709645,
+      "test_mae_mean": 0.270961107255737
+    },
+    "rec_local": {
+      "n_seeds": 1,
+      "test_mse_mean": 0.22560274442751546,
+      "test_mae_mean": 0.27086114535699046
+    },
+    "timealign_full": {
+      "n_seeds": 1,
+      "test_mse_mean": 0.2257386446963581,
+      "test_mae_mean": 0.27097914421338964
+    },
+    "timealign_full_joint_gate": {
+      "n_seeds": 1,
+      "test_mse_mean": 0.20583371022085623,
+      "test_mae_mean": 0.25814565642638193
+    }
+  },
+  "Weather_H336": {
+    "base_mse": {
+      "n_seeds": 1,
+      "test_mse_mean": 0.27325055872039095,
+      "test_mae_mean": 0.3045583702001407
+    },
+    "rec_local": {
+      "n_seeds": 1,
+      "test_mse_mean": 0.27321154339523024,
+      "test_mae_mean": 0.304555446293922
+    },
+    "timealign_full": {
+      "n_seeds": 1,
+      "test_mse_mean": 0.27370360914924324,
+      "test_mae_mean": 0.30489654251542964
+    },
+    "timealign_full_joint_gate": {
+      "n_seeds": 1,
+      "test_mse_mean": 0.25777065146336176,
+      "test_mae_mean": 0.29534601486801415
+    }
+  },
+  "Weather_H96": {
+    "base_mse": {
+      "n_seeds": 1,
+      "test_mse_mean": 0.18191952080787843,
+      "test_mae_mean": 0.2349206813854346
+    },
+    "rec_local": {
+      "n_seeds": 1,
+      "test_mse_mean": 0.18190756253370274,
+      "test_mae_mean": 0.23493943408395704
+    },
+    "timealign_full": {
+      "n_seeds": 1,
+      "test_mse_mean": 0.1848042928464093,
+      "test_mae_mean": 0.23850279660852317
+    },
+    "timealign_full_joint_gate": {
+      "n_seeds": 1,
+      "test_mse_mean": 0.16373854645825944,
+      "test_mae_mean": 0.22120444549148838
+    }
+  }
+}

@@ -1,0 +1,292 @@
+{
+  "ETTh1": {
+    "RepeatLast": {
+      "numel": 0,
+      "real_scalars": 0,
+      "weight_bytes": 0,
+      "batch_1": {
+        "p50_us": 15.186,
+        "p95_us": 23.378850000000014
+      },
+      "batch_32": {
+        "p50_us": 34.616,
+        "p95_us": 64.10685000000001
+      }
+    },
+    "SeasonalNaive": {
+      "numel": 0,
+      "real_scalars": 0,
+      "weight_bytes": 0,
+      "batch_1": {
+        "p50_us": 35.678,
+        "p95_us": 59.6363500000001
+      },
+      "batch_32": {
+        "p50_us": 40.334500000000006,
+        "p95_us": 84.44265000000001
+      }
+    },
+    "NLinear": {
+      "numel": 32352,
+      "real_scalars": 32352,
+      "weight_bytes": 129408,
+      "batch_1": {
+        "p50_us": 58.518,
+        "p95_us": 118.2795
+      },
+      "batch_32": {
+        "p50_us": 545.8875,
+        "p95_us": 630.48335
+      }
+    },
+    "RLinear": {
+      "numel": 32366,
+      "real_scalars": 32366,
+      "weight_bytes": 129464,
+      "batch_1": {
+        "p50_us": 183.329,
+        "p95_us": 289.83765
+      },
+      "batch_32": {
+        "p50_us": 1867.1295,
+        "p95_us": 2493.1926000000003
+      }
+    },
+    "DLinear": {
+      "numel": 64704,
+      "real_scalars": 64704,
+      "weight_bytes": 258816,
+      "batch_1": {
+        "p50_us": 284.1295,
+        "p95_us": 400.61670000000015
+      },
+      "batch_32": {
+        "p50_us": 3622.7405,
+        "p95_us": 3968.2891
+      }
+    },
+    "FITSLinear": {
+      "numel": 980,
+      "real_scalars": 1960,
+      "weight_bytes": 7840,
+      "batch_1": {
+        "p50_us": 241.386,
+        "p95_us": 443.5143
+      },
+      "batch_32": {
+        "p50_us": 1995.8795,
+        "p95_us": 2205.74055
+      }
+    },
+    "MixLinear_Fixed": {
+      "numel": 51,
+      "real_scalars": 61,
+      "weight_bytes": 244,
+      "batch_1": {
+        "p50_us": 625.1565,
+        "p95_us": 817.12095
+      },
+      "batch_32": {
+        "p50_us": 4104.638,
+        "p95_us": 4856.76025
+      }
+    },
+    "MixLinear_FrozenCompact": {
+      "numel": 62,
+      "real_scalars": 72,
+      "weight_bytes": 288,
+      "batch_1": {
+        "p50_us": 865.6335,
+        "p95_us": 1115.5828500000002
+      },
+      "batch_32": {
+        "p50_us": 4442.6025,
+        "p95_us": 5083.6507
+      }
+    },
+    "MixLinear_FrozenTable": {
+      "numel": 79,
+      "real_scalars": 89,
+      "weight_bytes": 356,
+      "batch_1": {
+        "p50_us": 702.7239999999999,
+        "p95_us": 860.0483500000001
+      },
+      "batch_32": {
+        "p50_us": 4287.5965,
+        "p95_us": 4967.287950000001
+      }
+    },
+    "MixLinear_Ramp": {
+      "numel": 51,
+      "real_scalars": 61,
+      "weight_bytes": 244,
+      "batch_1": {
+        "p50_us": 652.374,
+        "p95_us": 847.97975
+      },
+      "batch_32": {
+        "p50_us": 4204.226000000001,
+        "p95_us": 4783.9829500000005
+      }
+    },
+    "RouteMixLinear_Top4": {
+      "numel": 79,
+      "real_scalars": 89,
+      "weight_bytes": 356,
+      "batch_1": {
+        "p50_us": 1439.8960000000002,
+        "p95_us": 1825.1271000000004
+      },
+      "batch_32": {
+        "p50_us": 9097.562,
+        "p95_us": 10074.599199999999
+      }
+    }
+  },
+  "Weather": {
+    "RepeatLast": {
+      "numel": 0,
+      "real_scalars": 0,
+      "weight_bytes": 0,
+      "batch_1": {
+        "p50_us": 15.322,
+        "p95_us": 20.957450000000005
+      },
+      "batch_32": {
+        "p50_us": 36.010000000000005,
+        "p95_us": 66.05530000000003
+      }
+    },
+    "SeasonalNaive": {
+      "numel": 0,
+      "real_scalars": 0,
+      "weight_bytes": 0,
+      "batch_1": {
+        "p50_us": 35.565,
+        "p95_us": 68.06015000000005
+      },
+      "batch_32": {
+        "p50_us": 97.797,
+        "p95_us": 169.55210000000002
+      }
+    },
+    "NLinear": {
+      "numel": 32352,
+      "real_scalars": 32352,
+      "weight_bytes": 129408,
+      "batch_1": {
+        "p50_us": 72.8335,
+        "p95_us": 133.0975
+      },
+      "batch_32": {
+        "p50_us": 1276.2745,
+        "p95_us": 1504.71035
+      }
+    },
+    "RLinear": {
+      "numel": 32394,
+      "real_scalars": 32394,
+      "weight_bytes": 129576,
+      "batch_1": {
+        "p50_us": 261.828,
+        "p95_us": 451.91330000000005
+      },
+      "batch_32": {
+        "p50_us": 4411.6455000000005,
+        "p95_us": 4870.934450000001
+      }
+    },
+    "DLinear": {
+      "numel": 64704,
+      "real_scalars": 64704,
+      "weight_bytes": 258816,
+      "batch_1": {
+        "p50_us": 330.077,
+        "p95_us": 453.22605000000004
+      },
+      "batch_32": {
+        "p50_us": 5341.1915,
+        "p95_us": 5884.4848
+      }
+    },
+    "FITSLinear": {
+      "numel": 980,
+      "real_scalars": 1960,
+      "weight_bytes": 7840,
+      "batch_1": {
+        "p50_us": 344.3905,
+        "p95_us": 475.05490000000003
+      },
+      "batch_32": {
+        "p50_us": 4984.9259999999995,
+        "p95_us": 5814.72425
+      }
+    },
+    "MixLinear_Fixed": {
+      "numel": 155,
+      "real_scalars": 205,
+      "weight_bytes": 820,
+      "batch_1": {
+        "p50_us": 752.9995,
+        "p95_us": 1171.49975
+      },
+      "batch_32": {
+        "p50_us": 7273.24,
+        "p95_us": 8633.0965
+      }
+    },
+    "MixLinear_FrozenCompact": {
+      "numel": 180,
+      "real_scalars": 230,
+      "weight_bytes": 920,
+      "batch_1": {
+        "p50_us": 814.406,
+        "p95_us": 999.9552500000001
+      },
+      "batch_32": {
+        "p50_us": 7591.896,
+        "p95_us": 8610.1706
+      }
+    },
+    "MixLinear_FrozenTable": {
+      "numel": 239,
+      "real_scalars": 289,
+      "weight_bytes": 1156,
+      "batch_1": {
+        "p50_us": 765.6469999999999,
+        "p95_us": 884.4804
+      },
+      "batch_32": {
+        "p50_us": 7338.638,
+        "p95_us": 7906.2769
+      }
+    },
+    "MixLinear_Ramp": {
+      "numel": 155,
+      "real_scalars": 205,
+      "weight_bytes": 820,
+      "batch_1": {
+        "p50_us": 730.391,
+        "p95_us": 824.45325
+      },
+      "batch_32": {
+        "p50_us": 7423.818499999999,
+        "p95_us": 8225.744200000001
+      }
+    },
+    "RouteMixLinear_Top4": {
+      "numel": 239,
+      "real_scalars": 289,
+      "weight_bytes": 1156,
+      "batch_1": {
+        "p50_us": 1676.2595000000001,
+        "p95_us": 1800.12625
+      },
+      "batch_32": {
+        "p50_us": 18366.5845,
+        "p95_us": 19486.1296
+      }
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "config": {
+    "protocol": "comparison",
+    "dataset": "ETTm2",
+    "model": "MixLinear",
+    "lookback": 336,
+    "horizon": 192,
+    "seed": 2024,
+    "period": 48,
+    "alpha": 0.25,
+    "lpf": 2,
+    "batch": 512,
+    "lr": 0.02,
+    "patience": 4,
+    "train_stride": 5
+  },
+  "borders": [
+    48776,
+    55744,
+    69680
+  ],
+  "origin_counts": [
+    48249,
+    6777,
+    13745
+  ],
+  "columns": [
+    "HUFL",
+    "HULL",
+    "MUFL",
+    "MULL",
+    "LUFL",
+    "LULL",
+    "OT"
+  ],
+  "data_sha256": "db973ca252c6410a30d0469b13d696cf919648d0f3fd588c60f03fdbdbadd1fd",
+  "parameters": {
+    "numel": 73,
+    "real_scalars": 85,
+    "weight_bytes": 340
+  },
+  "epochs_run": 10,
+  "best_epoch": 9,
+  "best_val_mse": 0.219159339331984,
+  "test": {
+    "mse": 0.15737868163316812,
+    "mae": 0.27072486188667394,
+    "channel_mse": [
+      0.27775741788799674,
+      0.1937420339638103,
+      0.11608058601627728,
+      0.22228558661136183,
+      0.055051381838305,
+      0.008451602538241742,
+      0.22828216257618375
+    ],
+    "channel_mae": [
+      0.37547187571262236,
+      0.33084409847850205,
+      0.2439379033651665,
+      0.347811750237563,
+      0.16345070935988865,
+      0.06925615809493582,
+      0.3643015379580392
+    ]
+  },
+  "elapsed_seconds": 35.97
+}

@@ -1,0 +1,2661 @@
+{
+  "datasets": {
+    "ETTm1": {
+      "horizons": {
+        "48": {
+          "seeds": [
+            2023,
+            2024,
+            2025
+          ],
+          "methods": {
+            "RepeatLast": {
+              "mse_mean": 1.4245622479319986,
+              "mse_std": 0.0,
+              "mae_mean": 0.7539438305771474,
+              "mae_std": 1.3597399555105182e-16,
+              "params": {
+                "numel": 0,
+                "real_scalars": 0,
+                "weight_bytes": 0
+              }
+            },
+            "SeasonalNaive": {
+              "mse_mean": 0.43864975506477427,
+              "mse_std": 0.0,
+              "mae_mean": 0.40301801780944574,
+              "mae_std": 0.0,
+              "params": {
+                "numel": 0,
+                "real_scalars": 0,
+                "weight_bytes": 0
+              }
+            },
+            "NLinear": {
+              "mse_mean": 0.31723357019231374,
+              "mse_std": 0.0010188701166229618,
+              "mae_mean": 0.3668685155167102,
+              "mae_std": 0.0008153124570535929,
+              "params": {
+                "numel": 16176,
+                "real_scalars": 16176,
+                "weight_bytes": 64704
+              }
+            },
+            "RLinear": {
+              "mse_mean": 0.31616761243246794,
+              "mse_std": 0.001749430593756668,
+              "mae_mean": 0.3647217361328757,
+              "mae_std": 0.0018282507483254697,
+              "params": {
+                "numel": 16190,
+                "real_scalars": 16190,
+                "weight_bytes": 64760
+              }
+            },
+            "DLinear": {
+              "mse_mean": 0.3070434024119832,
+              "mse_std": 0.00017869380925943914,
+              "mae_mean": 0.3573012852316593,
+              "mae_std": 0.0004759842185490302,
+              "params": {
+                "numel": 32352,
+                "real_scalars": 32352,
+                "weight_bytes": 129408
+              }
+            },
+            "FITSLinear": {
+              "mse_mean": 0.3234231884974152,
+              "mse_std": 0.00046735003852389886,
+              "mae_mean": 0.3725918693133237,
+              "mae_std": 0.0007165908930788144,
+              "params": {
+                "numel": 675,
+                "real_scalars": 1350,
+                "weight_bytes": 5400
+              }
+            },
+            "MixLinear_Fixed": {
+              "mse_mean": 0.40365237094308815,
+              "mse_std": 0.029537156636433186,
+              "mae_mean": 0.42643400277228194,
+              "mae_std": 0.02413996185840881,
+              "params": {
+                "numel": 59,
+                "real_scalars": 63,
+                "weight_bytes": 252
+              }
+            },
+            "MixLinear_FrozenTable": {
+              "mse_mean": 0.4081384012764202,
+              "mse_std": 0.027765335979371378,
+              "mae_mean": 0.4331391382892602,
+              "mae_std": 0.02216737354443545,
+              "params": {
+                "numel": 87,
+                "real_scalars": 91,
+                "weight_bytes": 364
+              }
+            },
+            "MixLinear_FrozenCompact": {
+              "mse_mean": 0.40805287616984426,
+              "mse_std": 0.027657829762335384,
+              "mae_mean": 0.43298853065100196,
+              "mae_std": 0.021947886292563955,
+              "params": {
+                "numel": 70,
+                "real_scalars": 74,
+                "weight_bytes": 296
+              }
+            },
+            "MixLinear_Ramp": {
+              "mse_mean": 0.4084501228165407,
+              "mse_std": 0.02819530127272987,
+              "mae_mean": 0.4333475989051092,
+              "mae_std": 0.02245575261490153,
+              "params": {
+                "numel": 73,
+                "real_scalars": 77,
+                "weight_bytes": 308
+              }
+            },
+            "MixLinear_JointTable": {
+              "mse_mean": 0.3961122623109192,
+              "mse_std": 0.02398298295361411,
+              "mae_mean": 0.4253611192813786,
+              "mae_std": 0.021856566259973106,
+              "params": {
+                "numel": 87,
+                "real_scalars": 91,
+                "weight_bytes": 364
+              }
+            },
+            "MixLinear_JointCompact": {
+              "mse_mean": 0.39593257122896136,
+              "mse_std": 0.023598630221585887,
+              "mae_mean": 0.4251131711052392,
+              "mae_std": 0.021370751575395787,
+              "params": {
+                "numel": 70,
+                "real_scalars": 74,
+                "weight_bytes": 296
+              }
+            },
+            "MixLinear_ValSelected": {
+              "mse_mean": 0.3961122623109192,
+              "mse_std": 0.02398298295361411,
+              "mae_mean": 0.4253611192813786,
+              "mae_std": 0.021856566259973106,
+              "params": {
+                "numel": 87,
+                "real_scalars": 91,
+                "weight_bytes": 364
+              }
+            }
+          }
+        },
+        "96": {
+          "seeds": [
+            2023,
+            2024,
+            2025
+          ],
+          "methods": {
+            "RepeatLast": {
+              "mse_mean": 1.4630736598974876,
+              "mse_std": 0.0,
+              "mae_mean": 0.7770576587155814,
+              "mae_std": 0.0,
+              "params": {
+                "numel": 0,
+                "real_scalars": 0,
+                "weight_bytes": 0
+              }
+            },
+            "SeasonalNaive": {
+              "mse_mean": 0.4395206424843992,
+              "mse_std": 0.0,
+              "mae_mean": 0.4033762058788266,
+              "mae_std": 0.0,
+              "params": {
+                "numel": 0,
+                "real_scalars": 0,
+                "weight_bytes": 0
+              }
+            },
+            "NLinear": {
+              "mse_mean": 0.34402531838164546,
+              "mse_std": 0.001027517346356772,
+              "mae_mean": 0.3847432818660275,
+              "mae_std": 0.0011018265460410392,
+              "params": {
+                "numel": 32352,
+                "real_scalars": 32352,
+                "weight_bytes": 129408
+              }
+            },
+            "RLinear": {
+              "mse_mean": 0.34020463409791296,
+              "mse_std": 0.0009487316818619769,
+              "mae_mean": 0.3810856238495841,
+              "mae_std": 0.0012786634863044062,
+              "params": {
+                "numel": 32366,
+                "real_scalars": 32366,
+                "weight_bytes": 129464
+              }
+            },
+            "DLinear": {
+              "mse_mean": 0.3331225899241239,
+              "mse_std": 0.00031734934251921153,
+              "mae_mean": 0.3748292066641607,
+              "mae_std": 0.00031887050937863195,
+              "params": {
+                "numel": 64704,
+                "real_scalars": 64704,
+                "weight_bytes": 258816
+              }
+            },
+            "FITSLinear": {
+              "mse_mean": 0.3407412705421407,
+              "mse_std": 0.0003977724049855761,
+              "mae_mean": 0.38174236864916106,
+              "mae_std": 0.0002668088441334797,
+              "params": {
+                "numel": 980,
+                "real_scalars": 1960,
+                "weight_bytes": 7840
+              }
+            },
+            "MixLinear_Fixed": {
+              "mse_mean": 0.3996849931799666,
+              "mse_std": 0.030794812811354582,
+              "mae_mean": 0.4235374796277791,
+              "mae_std": 0.025518376870497912,
+              "params": {
+                "numel": 67,
+                "real_scalars": 73,
+                "weight_bytes": 292
+              }
+            },
+            "MixLinear_FrozenTable": {
+              "mse_mean": 0.4032378749711852,
+              "mse_std": 0.03278609378989214,
+              "mae_mean": 0.42925589475492204,
+              "mae_std": 0.02640087723735796,
+              "params": {
+                "numel": 95,
+                "real_scalars": 101,
+                "weight_bytes": 404
+              }
+            },
+            "MixLinear_FrozenCompact": {
+              "mse_mean": 0.4023322101416602,
+              "mse_std": 0.03288519615139765,
+              "mae_mean": 0.4286916318860062,
+              "mae_std": 0.02627443840295372,
+              "params": {
+                "numel": 78,
+                "real_scalars": 84,
+                "weight_bytes": 336
+              }
+            },
+            "MixLinear_Ramp": {
+              "mse_mean": 0.40331707667040645,
+              "mse_std": 0.032713026426760085,
+              "mae_mean": 0.4293134741237569,
+              "mae_std": 0.026340589123735537,
+              "params": {
+                "numel": 81,
+                "real_scalars": 87,
+                "weight_bytes": 348
+              }
+            },
+            "MixLinear_JointTable": {
+              "mse_mean": 0.3952041709318053,
+              "mse_std": 0.02958123993223146,
+              "mae_mean": 0.4252965314099204,
+              "mae_std": 0.02570275325171417,
+              "params": {
+                "numel": 95,
+                "real_scalars": 101,
+                "weight_bytes": 404
+              }
+            },
+            "MixLinear_JointCompact": {
+              "mse_mean": 0.394597538166993,
+              "mse_std": 0.030314200373854735,
+              "mae_mean": 0.42491552392276316,
+              "mae_std": 0.026067027320539293,
+              "params": {
+                "numel": 78,
+                "real_scalars": 84,
+                "weight_bytes": 336
+              }
+            },
+            "MixLinear_ValSelected": {
+              "mse_mean": 0.3945108894696212,
+              "mse_std": 0.030167067104807255,
+              "mae_mean": 0.424881197017744,
+              "mae_std": 0.02600883608251087,
+              "params": {
+                "numel": 78,
+                "real_scalars": 84,
+                "weight_bytes": 336
+              }
+            }
+          }
+        },
+        "192": {
+          "seeds": [
+            2023,
+            2024,
+            2025
+          ],
+          "methods": {
+            "RepeatLast": {
+              "mse_mean": 1.5172321576153347,
+              "mse_std": 2.7194799110210365e-16,
+              "mae_mean": 0.8045556796519412,
+              "mae_std": 0.0,
+              "params": {
+                "numel": 0,
+                "real_scalars": 0,
+                "weight_bytes": 0
+              }
+            },
+            "SeasonalNaive": {
+              "mse_mean": 0.5142729590038453,
+              "mse_std": 0.0,
+              "mae_mean": 0.43861666625090495,
+              "mae_std": 6.798699777552591e-17,
+              "params": {
+                "numel": 0,
+                "real_scalars": 0,
+                "weight_bytes": 0
+              }
+            },
+            "NLinear": {
+              "mse_mean": 0.3991182301929574,
+              "mse_std": 0.000783456254057629,
+              "mae_mean": 0.41796329003872157,
+              "mae_std": 0.0005788043053746091,
+              "params": {
+                "numel": 64704,
+                "real_scalars": 64704,
+                "weight_bytes": 258816
+              }
+            },
+            "RLinear": {
+              "mse_mean": 0.3936017402889069,
+              "mse_std": 0.0014625986966188224,
+              "mae_mean": 0.41220386495556327,
+              "mae_std": 7.423892363407553e-05,
+              "params": {
+                "numel": 64718,
+                "real_scalars": 64718,
+                "weight_bytes": 258872
+              }
+            },
+            "DLinear": {
+              "mse_mean": 0.3848253964145944,
+              "mse_std": 0.0005261565229434819,
+              "mae_mean": 0.4058276423687606,
+              "mae_std": 0.00043301244236101797,
+              "params": {
+                "numel": 129408,
+                "real_scalars": 129408,
+                "weight_bytes": 517632
+              }
+            },
+            "FITSLinear": {
+              "mse_mean": 0.39094170183714344,
+              "mse_std": 0.00038661808124619096,
+              "mae_mean": 0.41005358389940305,
+              "mae_std": 0.00021433389384942838,
+              "params": {
+                "numel": 1768,
+                "real_scalars": 3536,
+                "weight_bytes": 14144
+              }
+            },
+            "MixLinear_Fixed": {
+              "mse_mean": 0.4476416138081951,
+              "mse_std": 0.02837953561548214,
+              "mae_mean": 0.4549616404907692,
+              "mae_std": 0.024554614077467077,
+              "params": {
+                "numel": 71,
+                "real_scalars": 81,
+                "weight_bytes": 324
+              }
+            },
+            "MixLinear_FrozenTable": {
+              "mse_mean": 0.4515535706830072,
+              "mse_std": 0.029298248863438556,
+              "mae_mean": 0.4603680099790222,
+              "mae_std": 0.025588362110422393,
+              "params": {
+                "numel": 99,
+                "real_scalars": 109,
+                "weight_bytes": 436
+              }
+            },
+            "MixLinear_FrozenCompact": {
+              "mse_mean": 0.450513761015604,
+              "mse_std": 0.02985034803185548,
+              "mae_mean": 0.4597827121538473,
+              "mae_std": 0.026174159203320908,
+              "params": {
+                "numel": 82,
+                "real_scalars": 92,
+                "weight_bytes": 368
+              }
+            },
+            "MixLinear_Ramp": {
+              "mse_mean": 0.45170982477358385,
+              "mse_std": 0.029479402349075128,
+              "mae_mean": 0.4606258492671191,
+              "mae_std": 0.02572436491726476,
+              "params": {
+                "numel": 85,
+                "real_scalars": 95,
+                "weight_bytes": 380
+              }
+            },
+            "MixLinear_JointTable": {
+              "mse_mean": 0.45032915882481417,
+              "mse_std": 0.031171864584315808,
+              "mae_mean": 0.45949864100521504,
+              "mae_std": 0.027369209864336462,
+              "params": {
+                "numel": 99,
+                "real_scalars": 109,
+                "weight_bytes": 436
+              }
+            },
+            "MixLinear_JointCompact": {
+              "mse_mean": 0.44935364325833166,
+              "mse_std": 0.03187710218484562,
+              "mae_mean": 0.45899420827259546,
+              "mae_std": 0.028029983935512662,
+              "params": {
+                "numel": 82,
+                "real_scalars": 92,
+                "weight_bytes": 368
+              }
+            },
+            "MixLinear_ValSelected": {
+              "mse_mean": 0.44935364325833166,
+              "mse_std": 0.03187710218484562,
+              "mae_mean": 0.45899420827259546,
+              "mae_std": 0.028029983935512662,
+              "params": {
+                "numel": 82,
+                "real_scalars": 92,
+                "weight_bytes": 368
+              }
+            }
+          }
+        },
+        "336": {
+          "seeds": [
+            2023,
+            2024,
+            2025
+          ],
+          "methods": {
+            "RepeatLast": {
+              "mse_mean": 1.576720470621198,
+              "mse_std": 0.0,
+              "mae_mean": 0.8313445865056425,
+              "mae_std": 0.0,
+              "params": {
+                "numel": 0,
+                "real_scalars": 0,
+                "weight_bytes": 0
+              }
+            },
+            "SeasonalNaive": {
+              "mse_mean": 0.5943639005746485,
+              "mse_std": 0.0,
+              "mae_mean": 0.47600489645866945,
+              "mae_std": 0.0,
+              "params": {
+                "numel": 0,
+                "real_scalars": 0,
+                "weight_bytes": 0
+              }
+            },
+            "NLinear": {
+              "mse_mean": 0.4490333435280101,
+              "mse_std": 0.0002854609088804346,
+              "mae_mean": 0.4491861619751298,
+              "mae_std": 0.0006313728000245732,
+              "params": {
+                "numel": 113232,
+                "real_scalars": 113232,
+                "weight_bytes": 452928
+              }
+            },
+            "RLinear": {
+              "mse_mean": 0.44404299601081165,
+              "mse_std": 0.0015876631886977655,
+              "mae_mean": 0.4448751813028243,
+              "mae_std": 0.000998229389432909,
+              "params": {
+                "numel": 113246,
+                "real_scalars": 113246,
+                "weight_bytes": 452984
+              }
+            },
+            "DLinear": {
+              "mse_mean": 0.4324441125337195,
+              "mse_std": 0.0002502092827921453,
+              "mae_mean": 0.4371905278071873,
+              "mae_std": 9.357160727633728e-05,
+              "params": {
+                "numel": 226464,
+                "real_scalars": 226464,
+                "weight_bytes": 905856
+              }
+            },
+            "FITSLinear": {
+              "mse_mean": 0.44022977973741223,
+              "mse_std": 0.0006802454448499339,
+              "mae_mean": 0.4433915407835836,
+              "mae_std": 0.0005341481232673306,
+              "params": {
+                "numel": 3612,
+                "real_scalars": 7224,
+                "weight_bytes": 28896
+              }
+            },
+            "MixLinear_Fixed": {
+              "mse_mean": 0.4971476079895547,
+              "mse_std": 0.02396295650963389,
+              "mae_mean": 0.4839200975781472,
+              "mae_std": 0.02343334138663434,
+              "params": {
+                "numel": 83,
+                "real_scalars": 99,
+                "weight_bytes": 396
+              }
+            },
+            "MixLinear_FrozenTable": {
+              "mse_mean": 0.4995424567554955,
+              "mse_std": 0.025587731812716254,
+              "mae_mean": 0.48821720014132675,
+              "mae_std": 0.02532112088616861,
+              "params": {
+                "numel": 111,
+                "real_scalars": 127,
+                "weight_bytes": 508
+              }
+            },
+            "MixLinear_FrozenCompact": {
+              "mse_mean": 0.49906636235554763,
+              "mse_std": 0.025420582405608638,
+              "mae_mean": 0.4877947862476262,
+              "mae_std": 0.02517516976864328,
+              "params": {
+                "numel": 94,
+                "real_scalars": 110,
+                "weight_bytes": 440
+              }
+            },
+            "MixLinear_Ramp": {
+              "mse_mean": 0.4995683039772943,
+              "mse_std": 0.025310317877879046,
+              "mae_mean": 0.48808518079327556,
+              "mae_std": 0.02517676462071221,
+              "params": {
+                "numel": 97,
+                "real_scalars": 113,
+                "weight_bytes": 452
+              }
+            },
+            "MixLinear_JointTable": {
+              "mse_mean": 0.4988923012122826,
+              "mse_std": 0.025204256208949775,
+              "mae_mean": 0.4881433226227352,
+              "mae_std": 0.024426813687133675,
+              "params": {
+                "numel": 111,
+                "real_scalars": 127,
+                "weight_bytes": 508
+              }
+            },
+            "MixLinear_JointCompact": {
+              "mse_mean": 0.49810358500830726,
+              "mse_std": 0.024819211714075643,
+              "mae_mean": 0.48748947410542226,
+              "mae_std": 0.02399004157239791,
+              "params": {
+                "numel": 94,
+                "real_scalars": 110,
+                "weight_bytes": 440
+              }
+            },
+            "MixLinear_ValSelected": {
+              "mse_mean": 0.49810358500830726,
+              "mse_std": 0.024819211714075643,
+              "mae_mean": 0.48748947410542226,
+              "mae_std": 0.02399004157239791,
+              "params": {
+                "numel": 94,
+                "real_scalars": 110,
+                "weight_bytes": 440
+              }
+            }
+          }
+        }
+      },
+      "avg_4h": {
+        "RepeatLast": {
+          "mse_mean": 1.4953971340165046,
+          "mae_mean": 0.7917254388625781
+        },
+        "SeasonalNaive": {
+          "mse_mean": 0.49670181428191684,
+          "mae_mean": 0.4302539465994617
+        },
+        "NLinear": {
+          "mse_mean": 0.3773526155737317,
+          "mae_mean": 0.40469031234914726
+        },
+        "RLinear": {
+          "mse_mean": 0.3735042457075249,
+          "mae_mean": 0.4007216015602118
+        },
+        "DLinear": {
+          "mse_mean": 0.3643588753211053,
+          "mae_mean": 0.39378716551794196
+        },
+        "FITSLinear": {
+          "mse_mean": 0.3738339851535279,
+          "mae_mean": 0.4019448406613679
+        },
+        "MixLinear_Fixed": {
+          "mse_mean": 0.43703164648020115,
+          "mae_mean": 0.4472133051172444
+        },
+        "MixLinear_FrozenTable": {
+          "mse_mean": 0.440618075921527,
+          "mae_mean": 0.4527450607911328
+        },
+        "MixLinear_FrozenCompact": {
+          "mse_mean": 0.43999130242066403,
+          "mae_mean": 0.4523144152346204
+        },
+        "MixLinear_Ramp": {
+          "mse_mean": 0.4407613320594563,
+          "mae_mean": 0.4528430257723152
+        },
+        "MixLinear_JointTable": {
+          "mse_mean": 0.4351344733199553,
+          "mae_mean": 0.44957490357981233
+        },
+        "MixLinear_JointCompact": {
+          "mse_mean": 0.43449683441564835,
+          "mae_mean": 0.449128094351505
+        },
+        "MixLinear_ValSelected": {
+          "mse_mean": 0.43452009501179484,
+          "mae_mean": 0.4491814996692851
+        }
+      }
+    },
+    "ETTm2": {
+      "horizons": {
+        "48": {
+          "seeds": [
+            2023,
+            2024,
+            2025
+          ],
+          "methods": {
+            "RepeatLast": {
+              "mse_mean": 0.17449797994542793,
+              "mse_std": 0.0,
+              "mae_mean": 0.284664700684538,
+              "mae_std": 0.0,
+              "params": {
+                "numel": 0,
+                "real_scalars": 0,
+                "weight_bytes": 0
+              }
+            },
+            "SeasonalNaive": {
+              "mse_mean": 0.16785173005744725,
+              "mse_std": 0.0,
+              "mae_mean": 0.26882769262639433,
+              "mae_std": 0.0,
+              "params": {
+                "numel": 0,
+                "real_scalars": 0,
+                "weight_bytes": 0
+              }
+            },
+            "NLinear": {
+              "mse_mean": 0.09687517815586276,
+              "mse_std": 0.0005742284344249316,
+              "mae_mean": 0.2106060144825659,
+              "mae_std": 0.0007265249387822311,
+              "params": {
+                "numel": 16176,
+                "real_scalars": 16176,
+                "weight_bytes": 64704
+              }
+            },
+            "RLinear": {
+              "mse_mean": 0.09716903198561287,
+              "mse_std": 0.0006038241961480605,
+              "mae_mean": 0.2106268716735864,
+              "mae_std": 0.0006305876767333436,
+              "params": {
+                "numel": 16190,
+                "real_scalars": 16190,
+                "weight_bytes": 64760
+              }
+            },
+            "DLinear": {
+              "mse_mean": 0.09416953976694169,
+              "mse_std": 0.0002957753824538819,
+              "mae_mean": 0.2071276657878891,
+              "mae_std": 0.00044663523335460297,
+              "params": {
+                "numel": 32352,
+                "real_scalars": 32352,
+                "weight_bytes": 129408
+              }
+            },
+            "FITSLinear": {
+              "mse_mean": 0.09882441056628433,
+              "mse_std": 0.00011144710884254826,
+              "mae_mean": 0.2132543383020863,
+              "mae_std": 8.038312533761349e-05,
+              "params": {
+                "numel": 675,
+                "real_scalars": 1350,
+                "weight_bytes": 5400
+              }
+            },
+            "MixLinear_Fixed": {
+              "mse_mean": 0.13252099406060341,
+              "mse_std": 0.012898866245508294,
+              "mae_mean": 0.2547736475661658,
+              "mae_std": 0.017361899644342663,
+              "params": {
+                "numel": 61,
+                "real_scalars": 67,
+                "weight_bytes": 268
+              }
+            },
+            "MixLinear_FrozenTable": {
+              "mse_mean": 0.13241995320447186,
+              "mse_std": 0.01357163755710525,
+              "mae_mean": 0.2548021682999129,
+              "mae_std": 0.01812991778675387,
+              "params": {
+                "numel": 89,
+                "real_scalars": 95,
+                "weight_bytes": 380
+              }
+            },
+            "MixLinear_FrozenCompact": {
+              "mse_mean": 0.13241911977699952,
+              "mse_std": 0.013553979013610834,
+              "mae_mean": 0.2547742400995587,
+              "mae_std": 0.018078689069391373,
+              "params": {
+                "numel": 72,
+                "real_scalars": 78,
+                "weight_bytes": 312
+              }
+            },
+            "MixLinear_Ramp": {
+              "mse_mean": 0.13241250676888336,
+              "mse_std": 0.013563581172174474,
+              "mae_mean": 0.2547787021708272,
+              "mae_std": 0.018098506494756778,
+              "params": {
+                "numel": 75,
+                "real_scalars": 81,
+                "weight_bytes": 324
+              }
+            },
+            "MixLinear_JointTable": {
+              "mse_mean": 0.13057353645321887,
+              "mse_std": 0.01413334167133396,
+              "mae_mean": 0.2528059532975709,
+              "mae_std": 0.018430487741960627,
+              "params": {
+                "numel": 89,
+                "real_scalars": 95,
+                "weight_bytes": 380
+              }
+            },
+            "MixLinear_JointCompact": {
+              "mse_mean": 0.13034288372053923,
+              "mse_std": 0.014154031027961244,
+              "mae_mean": 0.2524682829121111,
+              "mae_std": 0.01849168829569486,
+              "params": {
+                "numel": 72,
+                "real_scalars": 78,
+                "weight_bytes": 312
+              }
+            },
+            "MixLinear_ValSelected": {
+              "mse_mean": 0.13035379449767284,
+              "mse_std": 0.014141156312667266,
+              "mae_mean": 0.25248023178504136,
+              "mae_std": 0.018478647107323044,
+              "params": {
+                "numel": 72,
+                "real_scalars": 78,
+                "weight_bytes": 312
+              }
+            }
+          }
+        },
+        "96": {
+          "seeds": [
+            2023,
+            2024,
+            2025
+          ],
+          "methods": {
+            "RepeatLast": {
+              "mse_mean": 0.2018130307627741,
+              "mse_std": 0.0,
+              "mae_mean": 0.3099272417812943,
+              "mae_std": 0.0,
+              "params": {
+                "numel": 0,
+                "real_scalars": 0,
+                "weight_bytes": 0
+              }
+            },
+            "SeasonalNaive": {
+              "mse_mean": 0.16799494371790577,
+              "mse_std": 0.0,
+              "mae_mean": 0.2688494675055438,
+              "mae_std": 0.0,
+              "params": {
+                "numel": 0,
+                "real_scalars": 0,
+                "weight_bytes": 0
+              }
+            },
+            "NLinear": {
+              "mse_mean": 0.1171937465944574,
+              "mse_std": 0.0010611357546867724,
+              "mae_mean": 0.23206559773323399,
+              "mae_std": 0.001389817936350366,
+              "params": {
+                "numel": 32352,
+                "real_scalars": 32352,
+                "weight_bytes": 129408
+              }
+            },
+            "RLinear": {
+              "mse_mean": 0.11677334407408362,
+              "mse_std": 0.00033223156260791945,
+              "mae_mean": 0.2305789480883779,
+              "mae_std": 0.0005585626979887613,
+              "params": {
+                "numel": 32366,
+                "real_scalars": 32366,
+                "weight_bytes": 129464
+              }
+            },
+            "DLinear": {
+              "mse_mean": 0.11399187163554626,
+              "mse_std": 0.00015309746747180022,
+              "mae_mean": 0.22778108404683298,
+              "mae_std": 0.000248983467937175,
+              "params": {
+                "numel": 64704,
+                "real_scalars": 64704,
+                "weight_bytes": 258816
+              }
+            },
+            "FITSLinear": {
+              "mse_mean": 0.11644601463688935,
+              "mse_std": 0.0002531864733923553,
+              "mae_mean": 0.23060678528910797,
+              "mae_std": 0.0003152022456915229,
+              "params": {
+                "numel": 980,
+                "real_scalars": 1960,
+                "weight_bytes": 7840
+              }
+            },
+            "MixLinear_Fixed": {
+              "mse_mean": 0.13285759653457063,
+              "mse_std": 0.004384901206884689,
+              "mae_mean": 0.24825142557069757,
+              "mae_std": 0.004182705878197466,
+              "params": {
+                "numel": 69,
+                "real_scalars": 77,
+                "weight_bytes": 308
+              }
+            },
+            "MixLinear_FrozenTable": {
+              "mse_mean": 0.13290191613883243,
+              "mse_std": 0.004979211003759056,
+              "mae_mean": 0.24833638425747262,
+              "mae_std": 0.005355197568545705,
+              "params": {
+                "numel": 97,
+                "real_scalars": 105,
+                "weight_bytes": 420
+              }
+            },
+            "MixLinear_FrozenCompact": {
+              "mse_mean": 0.13285402182232234,
+              "mse_std": 0.004952989918006504,
+              "mae_mean": 0.24837417214240753,
+              "mae_std": 0.005440135672321582,
+              "params": {
+                "numel": 80,
+                "real_scalars": 88,
+                "weight_bytes": 352
+              }
+            },
+            "MixLinear_Ramp": {
+              "mse_mean": 0.1327413967621781,
+              "mse_std": 0.004782388589810253,
+              "mae_mean": 0.24817121277555212,
+              "mae_std": 0.005073058248783795,
+              "params": {
+                "numel": 83,
+                "real_scalars": 91,
+                "weight_bytes": 364
+              }
+            },
+            "MixLinear_JointTable": {
+              "mse_mean": 0.1323504288383717,
+              "mse_std": 0.004067798996017446,
+              "mae_mean": 0.24788839263690643,
+              "mae_std": 0.004443139909041698,
+              "params": {
+                "numel": 97,
+                "real_scalars": 105,
+                "weight_bytes": 420
+              }
+            },
+            "MixLinear_JointCompact": {
+              "mse_mean": 0.13241770545159084,
+              "mse_std": 0.004238393610985921,
+              "mae_mean": 0.2480195283948425,
+              "mae_std": 0.004689704796575427,
+              "params": {
+                "numel": 80,
+                "real_scalars": 88,
+                "weight_bytes": 352
+              }
+            },
+            "MixLinear_ValSelected": {
+              "mse_mean": 0.13235042883848727,
+              "mse_std": 0.004067798995895583,
+              "mae_mean": 0.2478883926355064,
+              "mae_std": 0.0044431399106500055,
+              "params": {
+                "numel": 97,
+                "real_scalars": 105,
+                "weight_bytes": 420
+              }
+            }
+          }
+        },
+        "192": {
+          "seeds": [
+            2023,
+            2024,
+            2025
+          ],
+          "methods": {
+            "RepeatLast": {
+              "mse_mean": 0.23531640284670988,
+              "mse_std": 0.0,
+              "mae_mean": 0.33660269961181727,
+              "mae_std": 6.798699777552591e-17,
+              "params": {
+                "numel": 0,
+                "real_scalars": 0,
+                "weight_bytes": 0
+              }
+            },
+            "SeasonalNaive": {
+              "mse_mean": 0.19111285292177807,
+              "mse_std": 0.0,
+              "mae_mean": 0.29034960173245206,
+              "mae_std": 0.0,
+              "params": {
+                "numel": 0,
+                "real_scalars": 0,
+                "weight_bytes": 0
+              }
+            },
+            "NLinear": {
+              "mse_mean": 0.1470641009952934,
+              "mse_std": 0.001716284813748437,
+              "mae_mean": 0.2597265268881,
+              "mae_std": 0.0016648715653869333,
+              "params": {
+                "numel": 64704,
+                "real_scalars": 64704,
+                "weight_bytes": 258816
+              }
+            },
+            "RLinear": {
+              "mse_mean": 0.14682740592437002,
+              "mse_std": 0.00144629229484322,
+              "mae_mean": 0.2586803127307826,
+              "mae_std": 0.0011974902906959908,
+              "params": {
+                "numel": 64718,
+                "real_scalars": 64718,
+                "weight_bytes": 258872
+              }
+            },
+            "DLinear": {
+              "mse_mean": 0.1421068894485613,
+              "mse_std": 0.00046460855661138067,
+              "mae_mean": 0.25526021532914783,
+              "mae_std": 0.0007430771466421715,
+              "params": {
+                "numel": 129408,
+                "real_scalars": 129408,
+                "weight_bytes": 517632
+              }
+            },
+            "FITSLinear": {
+              "mse_mean": 0.14363636408030306,
+              "mse_std": 0.00010484549967525112,
+              "mae_mean": 0.25530203921686906,
+              "mae_std": 9.046771258706364e-05,
+              "params": {
+                "numel": 1768,
+                "real_scalars": 3536,
+                "weight_bytes": 14144
+              }
+            },
+            "MixLinear_Fixed": {
+              "mse_mean": 0.1555012032914379,
+              "mse_std": 0.0016351468828153298,
+              "mae_mean": 0.26818404451160976,
+              "mae_std": 0.0022024353212797294,
+              "params": {
+                "numel": 73,
+                "real_scalars": 85,
+                "weight_bytes": 340
+              }
+            },
+            "MixLinear_FrozenTable": {
+              "mse_mean": 0.15569302452851003,
+              "mse_std": 0.001406419436431881,
+              "mae_mean": 0.26843587364741855,
+              "mae_std": 0.0013316325934335008,
+              "params": {
+                "numel": 101,
+                "real_scalars": 113,
+                "weight_bytes": 452
+              }
+            },
+            "MixLinear_FrozenCompact": {
+              "mse_mean": 0.15570396776590675,
+              "mse_std": 0.001488187966936986,
+              "mae_mean": 0.2685605479764952,
+              "mae_std": 0.001328681735566705,
+              "params": {
+                "numel": 84,
+                "real_scalars": 96,
+                "weight_bytes": 384
+              }
+            },
+            "MixLinear_Ramp": {
+              "mse_mean": 0.1556712456796205,
+              "mse_std": 0.0014393341547070775,
+              "mae_mean": 0.2684742439922295,
+              "mae_std": 0.0013238028617850075,
+              "params": {
+                "numel": 87,
+                "real_scalars": 99,
+                "weight_bytes": 396
+              }
+            },
+            "MixLinear_JointTable": {
+              "mse_mean": 0.15554639220714248,
+              "mse_std": 0.0015462599008220703,
+              "mae_mean": 0.26830355468368755,
+              "mae_std": 0.001449650239014533,
+              "params": {
+                "numel": 101,
+                "real_scalars": 113,
+                "weight_bytes": 452
+              }
+            },
+            "MixLinear_JointCompact": {
+              "mse_mean": 0.15558774468233025,
+              "mse_std": 0.0016120652692198367,
+              "mae_mean": 0.2684408362829926,
+              "mae_std": 0.0014471195422536053,
+              "params": {
+                "numel": 84,
+                "real_scalars": 96,
+                "weight_bytes": 384
+              }
+            },
+            "MixLinear_ValSelected": {
+              "mse_mean": 0.15563556308426976,
+              "mse_std": 0.0016035322756700532,
+              "mae_mean": 0.2687810087432147,
+              "mae_std": 0.001749216771883232,
+              "params": {
+                "numel": 101,
+                "real_scalars": 113,
+                "weight_bytes": 452
+              }
+            }
+          }
+        },
+        "336": {
+          "seeds": [
+            2023,
+            2024,
+            2025
+          ],
+          "methods": {
+            "RepeatLast": {
+              "mse_mean": 0.27037023990053405,
+              "mse_std": 0.0,
+              "mae_mean": 0.3612617836020194,
+              "mae_std": 6.798699777552591e-17,
+              "params": {
+                "numel": 0,
+                "real_scalars": 0,
+                "weight_bytes": 0
+              }
+            },
+            "SeasonalNaive": {
+              "mse_mean": 0.22545700817410644,
+              "mse_std": 3.3993498887762956e-17,
+              "mae_mean": 0.31523911379090436,
+              "mae_std": 0.0,
+              "params": {
+                "numel": 0,
+                "real_scalars": 0,
+                "weight_bytes": 0
+              }
+            },
+            "NLinear": {
+              "mse_mean": 0.17835951034389164,
+              "mse_std": 0.0020264213535156964,
+              "mae_mean": 0.2853698701612941,
+              "mae_std": 0.0020115045437965194,
+              "params": {
+                "numel": 113232,
+                "real_scalars": 113232,
+                "weight_bytes": 452928
+              }
+            },
+            "RLinear": {
+              "mse_mean": 0.1762423548652534,
+              "mse_std": 0.0011311364152101048,
+              "mae_mean": 0.2827013488658603,
+              "mae_std": 0.0008894988740209475,
+              "params": {
+                "numel": 113246,
+                "real_scalars": 113246,
+                "weight_bytes": 452984
+              }
+            },
+            "DLinear": {
+              "mse_mean": 0.17133728343526008,
+              "mse_std": 0.0006110396783812061,
+              "mae_mean": 0.28094003550432833,
+              "mae_std": 0.000894576599074004,
+              "params": {
+                "numel": 226464,
+                "real_scalars": 226464,
+                "weight_bytes": 905856
+              }
+            },
+            "FITSLinear": {
+              "mse_mean": 0.17269294903558494,
+              "mse_std": 0.00017862163739675732,
+              "mae_mean": 0.2787304118168082,
+              "mae_std": 0.00016796336355209813,
+              "params": {
+                "numel": 3612,
+                "real_scalars": 7224,
+                "weight_bytes": 28896
+              }
+            },
+            "MixLinear_Fixed": {
+              "mse_mean": 0.18835575384028658,
+              "mse_std": 0.001463052070512538,
+              "mae_mean": 0.2952034830343593,
+              "mae_std": 0.0016609071406196191,
+              "params": {
+                "numel": 85,
+                "real_scalars": 103,
+                "weight_bytes": 412
+              }
+            },
+            "MixLinear_FrozenTable": {
+              "mse_mean": 0.18805170428673398,
+              "mse_std": 0.001709526310728729,
+              "mae_mean": 0.29471524706294866,
+              "mae_std": 0.0019835703115440406,
+              "params": {
+                "numel": 113,
+                "real_scalars": 131,
+                "weight_bytes": 524
+              }
+            },
+            "MixLinear_FrozenCompact": {
+              "mse_mean": 0.1879473772385999,
+              "mse_std": 0.0015782967999022248,
+              "mae_mean": 0.29453732270217126,
+              "mae_std": 0.0017911597022763706,
+              "params": {
+                "numel": 96,
+                "real_scalars": 114,
+                "weight_bytes": 456
+              }
+            },
+            "MixLinear_Ramp": {
+              "mse_mean": 0.1880720957821196,
+              "mse_std": 0.0014160926210294326,
+              "mae_mean": 0.2946582904567184,
+              "mae_std": 0.0016256376459013433,
+              "params": {
+                "numel": 99,
+                "real_scalars": 117,
+                "weight_bytes": 468
+              }
+            },
+            "MixLinear_JointTable": {
+              "mse_mean": 0.18716760978799155,
+              "mse_std": 0.000314898008630463,
+              "mae_mean": 0.29391805059148157,
+              "mae_std": 0.0006298894586356313,
+              "params": {
+                "numel": 113,
+                "real_scalars": 131,
+                "weight_bytes": 524
+              }
+            },
+            "MixLinear_JointCompact": {
+              "mse_mean": 0.18655367731451408,
+              "mse_std": 0.0007734106065895459,
+              "mae_mean": 0.29325275858142796,
+              "mae_std": 0.0006926115093174398,
+              "params": {
+                "numel": 96,
+                "real_scalars": 114,
+                "weight_bytes": 456
+              }
+            },
+            "MixLinear_ValSelected": {
+              "mse_mean": 0.18660846140176268,
+              "mse_std": 0.00086508010960593,
+              "mae_mean": 0.29333044418031157,
+              "mae_std": 0.0008207582880931817,
+              "params": {
+                "numel": 96,
+                "real_scalars": 114,
+                "weight_bytes": 456
+              }
+            }
+          }
+        }
+      },
+      "avg_4h": {
+        "RepeatLast": {
+          "mse_mean": 0.22049941336386147,
+          "mae_mean": 0.3231141064199172
+        },
+        "SeasonalNaive": {
+          "mse_mean": 0.18810413371780937,
+          "mae_mean": 0.2858164689138236
+        },
+        "NLinear": {
+          "mse_mean": 0.1348731340223763,
+          "mae_mean": 0.24694200231629848
+        },
+        "RLinear": {
+          "mse_mean": 0.13425303421232998,
+          "mae_mean": 0.2456468703396518
+        },
+        "DLinear": {
+          "mse_mean": 0.13040139607157733,
+          "mae_mean": 0.24277725016704954
+        },
+        "FITSLinear": {
+          "mse_mean": 0.13289993457976543,
+          "mae_mean": 0.24447339365621784
+        },
+        "MixLinear_Fixed": {
+          "mse_mean": 0.15230888693172462,
+          "mae_mean": 0.26660315017070807
+        },
+        "MixLinear_FrozenTable": {
+          "mse_mean": 0.15226664953963706,
+          "mae_mean": 0.2665724183169382
+        },
+        "MixLinear_FrozenCompact": {
+          "mse_mean": 0.15223112165095712,
+          "mae_mean": 0.2665615707301582
+        },
+        "MixLinear_Ramp": {
+          "mse_mean": 0.1522243112482004,
+          "mae_mean": 0.2665206123488318
+        },
+        "MixLinear_JointTable": {
+          "mse_mean": 0.15140949182168115,
+          "mae_mean": 0.2657289878024116
+        },
+        "MixLinear_JointCompact": {
+          "mse_mean": 0.15122550279224362,
+          "mae_mean": 0.26554535154284353
+        },
+        "MixLinear_ValSelected": {
+          "mse_mean": 0.15123706195554815,
+          "mae_mean": 0.2656200193360185
+        }
+      }
+    },
+    "Exchange": {
+      "horizons": {
+        "48": {
+          "seeds": [
+            2023,
+            2024,
+            2025
+          ],
+          "methods": {
+            "RepeatLast": {
+              "mse_mean": 0.04210225158451394,
+              "mse_std": 8.498374721940739e-18,
+              "mae_mean": 0.1391248657865514,
+              "mae_std": 0.0,
+              "params": {
+                "numel": 0,
+                "real_scalars": 0,
+                "weight_bytes": 0
+              }
+            },
+            "SeasonalNaive": {
+              "mse_mean": 0.045393544493553574,
+              "mse_std": 8.498374721940739e-18,
+              "mae_mean": 0.14658716635835484,
+              "mae_std": 0.0,
+              "params": {
+                "numel": 0,
+                "real_scalars": 0,
+                "weight_bytes": 0
+              }
+            },
+            "NLinear": {
+              "mse_mean": 0.0451906979126829,
+              "mse_std": 0.0005912099988466284,
+              "mae_mean": 0.14678107523930137,
+              "mae_std": 0.0010155497000518192,
+              "params": {
+                "numel": 16176,
+                "real_scalars": 16176,
+                "weight_bytes": 64704
+              }
+            },
+            "RLinear": {
+              "mse_mean": 0.04907540456989051,
+              "mse_std": 7.031178520634046e-05,
+              "mae_mean": 0.156859130143176,
+              "mae_std": 0.00023206745307391159,
+              "params": {
+                "numel": 16192,
+                "real_scalars": 16192,
+                "weight_bytes": 64768
+              }
+            },
+            "DLinear": {
+              "mse_mean": 0.047108205146223936,
+              "mse_std": 0.0005418885279527416,
+              "mae_mean": 0.1555537877251766,
+              "mae_std": 0.0013915744297003558,
+              "params": {
+                "numel": 32352,
+                "real_scalars": 32352,
+                "weight_bytes": 129408
+              }
+            },
+            "FITSLinear": {
+              "mse_mean": 0.050443797248339105,
+              "mse_std": 0.0006944224578243819,
+              "mae_mean": 0.16034688547546416,
+              "mae_std": 0.0016117946480485484,
+              "params": {
+                "numel": 675,
+                "real_scalars": 1350,
+                "weight_bytes": 5400
+              }
+            },
+            "MixLinear_Fixed": {
+              "mse_mean": 0.05930254876746116,
+              "mse_std": 0.001440010613776389,
+              "mae_mean": 0.17461972311585092,
+              "mae_std": 0.002783371169559296,
+              "params": {
+                "numel": 45,
+                "real_scalars": 55,
+                "weight_bytes": 220
+              }
+            },
+            "MixLinear_FrozenTable": {
+              "mse_mean": 0.05892115326542327,
+              "mse_std": 0.001469744679340262,
+              "mae_mean": 0.17424404926776807,
+              "mae_std": 0.0028258004971718612,
+              "params": {
+                "numel": 77,
+                "real_scalars": 87,
+                "weight_bytes": 348
+              }
+            },
+            "MixLinear_FrozenCompact": {
+              "mse_mean": 0.05886660862538911,
+              "mse_std": 0.0014696266020598008,
+              "mae_mean": 0.17418508395887375,
+              "mae_std": 0.0028014867132145666,
+              "params": {
+                "numel": 57,
+                "real_scalars": 67,
+                "weight_bytes": 268
+              }
+            },
+            "MixLinear_Ramp": {
+              "mse_mean": 0.05903819272538972,
+              "mse_std": 0.0014499432802462114,
+              "mae_mean": 0.1744013877309759,
+              "mae_std": 0.0028202497322545174,
+              "params": {
+                "numel": 61,
+                "real_scalars": 71,
+                "weight_bytes": 284
+              }
+            },
+            "MixLinear_JointTable": {
+              "mse_mean": 0.05596869082386847,
+              "mse_std": 0.0011605246873454779,
+              "mae_mean": 0.1694732744381318,
+              "mae_std": 0.0022513951285329284,
+              "params": {
+                "numel": 77,
+                "real_scalars": 87,
+                "weight_bytes": 348
+              }
+            },
+            "MixLinear_JointCompact": {
+              "mse_mean": 0.05587363790376499,
+              "mse_std": 0.0011767570061060307,
+              "mae_mean": 0.16934429343215054,
+              "mae_std": 0.0022401473898633396,
+              "params": {
+                "numel": 57,
+                "real_scalars": 67,
+                "weight_bytes": 268
+              }
+            },
+            "MixLinear_ValSelected": {
+              "mse_mean": 0.05587363790376499,
+              "mse_std": 0.0011767570061060307,
+              "mae_mean": 0.16934429343215054,
+              "mae_std": 0.0022401473898633396,
+              "params": {
+                "numel": 57,
+                "real_scalars": 67,
+                "weight_bytes": 268
+              }
+            }
+          }
+        },
+        "96": {
+          "seeds": [
+            2023,
+            2024,
+            2025
+          ],
+          "methods": {
+            "RepeatLast": {
+              "mse_mean": 0.08112569274901348,
+              "mse_std": 0.0,
+              "mae_mean": 0.19635661927562253,
+              "mae_std": 0.0,
+              "params": {
+                "numel": 0,
+                "real_scalars": 0,
+                "weight_bytes": 0
+              }
+            },
+            "SeasonalNaive": {
+              "mse_mean": 0.08449435130867282,
+              "mse_std": 0.0,
+              "mae_mean": 0.20201754372170086,
+              "mae_std": 0.0,
+              "params": {
+                "numel": 0,
+                "real_scalars": 0,
+                "weight_bytes": 0
+              }
+            },
+            "NLinear": {
+              "mse_mean": 0.08875625643449646,
+              "mse_std": 0.0003048295565197326,
+              "mae_mean": 0.2071613379371721,
+              "mae_std": 0.0004892504666659005,
+              "params": {
+                "numel": 32352,
+                "real_scalars": 32352,
+                "weight_bytes": 129408
+              }
+            },
+            "RLinear": {
+              "mse_mean": 0.09398272595432004,
+              "mse_std": 0.000642066521847787,
+              "mae_mean": 0.2156047886453972,
+              "mae_std": 0.0006977904192859839,
+              "params": {
+                "numel": 32368,
+                "real_scalars": 32368,
+                "weight_bytes": 129472
+              }
+            },
+            "DLinear": {
+              "mse_mean": 0.0870853746053832,
+              "mse_std": 0.0009212015755088845,
+              "mae_mean": 0.2155001912357352,
+              "mae_std": 0.001077468196004668,
+              "params": {
+                "numel": 64704,
+                "real_scalars": 64704,
+                "weight_bytes": 258816
+              }
+            },
+            "FITSLinear": {
+              "mse_mean": 0.09348886505468619,
+              "mse_std": 0.0010472831254263759,
+              "mae_mean": 0.21896204371204253,
+              "mae_std": 0.0018874312798099774,
+              "params": {
+                "numel": 980,
+                "real_scalars": 1960,
+                "weight_bytes": 7840
+              }
+            },
+            "MixLinear_Fixed": {
+              "mse_mean": 0.10158921166410638,
+              "mse_std": 0.003208929565151263,
+              "mae_mean": 0.22767303845565834,
+              "mae_std": 0.0056620104689857,
+              "params": {
+                "numel": 61,
+                "real_scalars": 77,
+                "weight_bytes": 308
+              }
+            },
+            "MixLinear_FrozenTable": {
+              "mse_mean": 0.10194054999249909,
+              "mse_std": 0.003116494562113918,
+              "mae_mean": 0.22828108684539336,
+              "mae_std": 0.005620339830720491,
+              "params": {
+                "numel": 93,
+                "real_scalars": 109,
+                "weight_bytes": 436
+              }
+            },
+            "MixLinear_FrozenCompact": {
+              "mse_mean": 0.10171008036274021,
+              "mse_std": 0.003147247517073191,
+              "mae_mean": 0.22812065081374847,
+              "mae_std": 0.005651354286779034,
+              "params": {
+                "numel": 73,
+                "real_scalars": 89,
+                "weight_bytes": 356
+              }
+            },
+            "MixLinear_Ramp": {
+              "mse_mean": 0.10193149606713803,
+              "mse_std": 0.003115106088512998,
+              "mae_mean": 0.2283138377194641,
+              "mae_std": 0.0056113144029148266,
+              "params": {
+                "numel": 77,
+                "real_scalars": 93,
+                "weight_bytes": 372
+              }
+            },
+            "MixLinear_JointTable": {
+              "mse_mean": 0.09917554303809978,
+              "mse_std": 0.0023425121015502614,
+              "mae_mean": 0.22474663960765903,
+              "mae_std": 0.004156526754761554,
+              "params": {
+                "numel": 93,
+                "real_scalars": 109,
+                "weight_bytes": 436
+              }
+            },
+            "MixLinear_JointCompact": {
+              "mse_mean": 0.09893226403696337,
+              "mse_std": 0.0023956363429643857,
+              "mae_mean": 0.22457089550635465,
+              "mae_std": 0.004207522253263214,
+              "params": {
+                "numel": 73,
+                "real_scalars": 89,
+                "weight_bytes": 356
+              }
+            },
+            "MixLinear_ValSelected": {
+              "mse_mean": 0.09893226403696337,
+              "mse_std": 0.0023956363429643857,
+              "mae_mean": 0.22457089550635465,
+              "mae_std": 0.004207522253263214,
+              "params": {
+                "numel": 73,
+                "real_scalars": 89,
+                "weight_bytes": 356
+              }
+            }
+          }
+        },
+        "192": {
+          "seeds": [
+            2023,
+            2024,
+            2025
+          ],
+          "methods": {
+            "RepeatLast": {
+              "mse_mean": 0.16711895143524738,
+              "mse_std": 0.0,
+              "mae_mean": 0.28867567918719866,
+              "mae_std": 0.0,
+              "params": {
+                "numel": 0,
+                "real_scalars": 0,
+                "weight_bytes": 0
+              }
+            },
+            "SeasonalNaive": {
+              "mse_mean": 0.17089599403311218,
+              "mse_std": 0.0,
+              "mae_mean": 0.2931107269938288,
+              "mae_std": 0.0,
+              "params": {
+                "numel": 0,
+                "real_scalars": 0,
+                "weight_bytes": 0
+              }
+            },
+            "NLinear": {
+              "mse_mean": 0.18144653881416453,
+              "mse_std": 0.000882780653534394,
+              "mae_mean": 0.3014107529557595,
+              "mae_std": 0.000783882685540199,
+              "params": {
+                "numel": 64704,
+                "real_scalars": 64704,
+                "weight_bytes": 258816
+              }
+            },
+            "RLinear": {
+              "mse_mean": 0.1952221433326499,
+              "mse_std": 0.0010039307847539763,
+              "mae_mean": 0.31333770940471684,
+              "mae_std": 0.0010178702027843747,
+              "params": {
+                "numel": 64720,
+                "real_scalars": 64720,
+                "weight_bytes": 258880
+              }
+            },
+            "DLinear": {
+              "mse_mean": 0.1677646377296231,
+              "mse_std": 0.007862759596944584,
+              "mae_mean": 0.3046083917998955,
+              "mae_std": 0.008365544001590244,
+              "params": {
+                "numel": 129408,
+                "real_scalars": 129408,
+                "weight_bytes": 517632
+              }
+            },
+            "FITSLinear": {
+              "mse_mean": 0.187967071647978,
+              "mse_std": 0.00046868142505912796,
+              "mae_mean": 0.31453257666628004,
+              "mae_std": 0.0004893115741038001,
+              "params": {
+                "numel": 1768,
+                "real_scalars": 3536,
+                "weight_bytes": 14144
+              }
+            },
+            "MixLinear_Fixed": {
+              "mse_mean": 0.19373726735849459,
+              "mse_std": 0.0015646507697944425,
+              "mae_mean": 0.316590247139949,
+              "mae_std": 0.0010541483075462946,
+              "params": {
+                "numel": 85,
+                "real_scalars": 115,
+                "weight_bytes": 460
+              }
+            },
+            "MixLinear_FrozenTable": {
+              "mse_mean": 0.19396264769449145,
+              "mse_std": 0.0015592262830575242,
+              "mae_mean": 0.31699035488669147,
+              "mae_std": 0.0009834763913333375,
+              "params": {
+                "numel": 117,
+                "real_scalars": 147,
+                "weight_bytes": 588
+              }
+            },
+            "MixLinear_FrozenCompact": {
+              "mse_mean": 0.19308040383847783,
+              "mse_std": 0.001710342434287041,
+              "mae_mean": 0.3166001493689669,
+              "mae_std": 0.0011395018744929236,
+              "params": {
+                "numel": 97,
+                "real_scalars": 127,
+                "weight_bytes": 508
+              }
+            },
+            "MixLinear_Ramp": {
+              "mse_mean": 0.19365633308263822,
+              "mse_std": 0.001634336519710131,
+              "mae_mean": 0.3168718288621012,
+              "mae_std": 0.0010239565350358708,
+              "params": {
+                "numel": 101,
+                "real_scalars": 131,
+                "weight_bytes": 524
+              }
+            },
+            "MixLinear_JointTable": {
+              "mse_mean": 0.19097496953508977,
+              "mse_std": 0.0016491079798866555,
+              "mae_mean": 0.31417264331087075,
+              "mae_std": 0.001062757144110464,
+              "params": {
+                "numel": 117,
+                "real_scalars": 147,
+                "weight_bytes": 588
+              }
+            },
+            "MixLinear_JointCompact": {
+              "mse_mean": 0.19010547069291125,
+              "mse_std": 0.0018831513222594385,
+              "mae_mean": 0.3138086695055165,
+              "mae_std": 0.0012286522867409175,
+              "params": {
+                "numel": 97,
+                "real_scalars": 127,
+                "weight_bytes": 508
+              }
+            },
+            "MixLinear_ValSelected": {
+              "mse_mean": 0.19058390155190064,
+              "mse_std": 0.0022929526845924314,
+              "mae_mean": 0.31398327211404664,
+              "mae_std": 0.0013824387566618843,
+              "params": {
+                "numel": 117,
+                "real_scalars": 147,
+                "weight_bytes": 588
+              }
+            }
+          }
+        },
+        "336": {
+          "seeds": [
+            2023,
+            2024,
+            2025
+          ],
+          "methods": {
+            "RepeatLast": {
+              "mse_mean": 0.3056997217663179,
+              "mse_std": 0.0,
+              "mae_mean": 0.39781499793547237,
+              "mae_std": 0.0,
+              "params": {
+                "numel": 0,
+                "real_scalars": 0,
+                "weight_bytes": 0
+              }
+            },
+            "SeasonalNaive": {
+              "mse_mean": 0.3098881316867894,
+              "mse_std": 0.0,
+              "mae_mean": 0.4013481533606959,
+              "mae_std": 6.798699777552591e-17,
+              "params": {
+                "numel": 0,
+                "real_scalars": 0,
+                "weight_bytes": 0
+              }
+            },
+            "NLinear": {
+              "mse_mean": 0.33679431188866377,
+              "mse_std": 0.004351980701249541,
+              "mae_mean": 0.41955419683157774,
+              "mae_std": 0.003041300084757532,
+              "params": {
+                "numel": 113232,
+                "real_scalars": 113232,
+                "weight_bytes": 452928
+              }
+            },
+            "RLinear": {
+              "mse_mean": 0.3624664969092759,
+              "mse_std": 0.002797621342948369,
+              "mae_mean": 0.43490497457022936,
+              "mae_std": 0.0018116393773644093,
+              "params": {
+                "numel": 113248,
+                "real_scalars": 113248,
+                "weight_bytes": 452992
+              }
+            },
+            "DLinear": {
+              "mse_mean": 0.3533148163735502,
+              "mse_std": 0.009509331529724508,
+              "mae_mean": 0.4514676299141804,
+              "mae_std": 0.003193537925385605,
+              "params": {
+                "numel": 226464,
+                "real_scalars": 226464,
+                "weight_bytes": 905856
+              }
+            },
+            "FITSLinear": {
+              "mse_mean": 0.3347854785046554,
+              "mse_std": 0.0006484119354165983,
+              "mae_mean": 0.4238793275501722,
+              "mae_std": 0.0005126567479163069,
+              "params": {
+                "numel": 3612,
+                "real_scalars": 7224,
+                "weight_bytes": 28896
+              }
+            },
+            "MixLinear_Fixed": {
+              "mse_mean": 0.33962680030854897,
+              "mse_std": 0.005767096684338833,
+              "mae_mean": 0.42528944200930024,
+              "mae_std": 0.0029306406916140256,
+              "params": {
+                "numel": 115,
+                "real_scalars": 165,
+                "weight_bytes": 660
+              }
+            },
+            "MixLinear_FrozenTable": {
+              "mse_mean": 0.3467627437556644,
+              "mse_std": 0.006011573332722452,
+              "mae_mean": 0.4299449135215063,
+              "mae_std": 0.0033687882169531505,
+              "params": {
+                "numel": 147,
+                "real_scalars": 197,
+                "weight_bytes": 788
+              }
+            },
+            "MixLinear_FrozenCompact": {
+              "mse_mean": 0.34360913254236586,
+              "mse_std": 0.005757825668103985,
+              "mae_mean": 0.42964174332320165,
+              "mae_std": 0.003151088101108543,
+              "params": {
+                "numel": 127,
+                "real_scalars": 177,
+                "weight_bytes": 708
+              }
+            },
+            "MixLinear_Ramp": {
+              "mse_mean": 0.3467429699281273,
+              "mse_std": 0.005968965050387116,
+              "mae_mean": 0.4299834391739766,
+              "mae_std": 0.0032848758311424344,
+              "params": {
+                "numel": 131,
+                "real_scalars": 181,
+                "weight_bytes": 724
+              }
+            },
+            "MixLinear_JointTable": {
+              "mse_mean": 0.34442413725463245,
+              "mse_std": 0.0058259563117506975,
+              "mae_mean": 0.42795220989843546,
+              "mae_std": 0.0035653996483868207,
+              "params": {
+                "numel": 147,
+                "real_scalars": 197,
+                "weight_bytes": 788
+              }
+            },
+            "MixLinear_JointCompact": {
+              "mse_mean": 0.34102705185499055,
+              "mse_std": 0.005865233451643455,
+              "mae_mean": 0.4275035721639973,
+              "mae_std": 0.003533439808140567,
+              "params": {
+                "numel": 127,
+                "real_scalars": 177,
+                "weight_bytes": 708
+              }
+            },
+            "MixLinear_ValSelected": {
+              "mse_mean": 0.3432457869729973,
+              "mse_std": 0.007748920053555631,
+              "mae_mean": 0.4277852112313336,
+              "mae_std": 0.0038184510764883756,
+              "params": {
+                "numel": 147,
+                "real_scalars": 197,
+                "weight_bytes": 788
+              }
+            }
+          }
+        }
+      },
+      "avg_4h": {
+        "RepeatLast": {
+          "mse_mean": 0.14901165438377317,
+          "mae_mean": 0.25549304054621125
+        },
+        "SeasonalNaive": {
+          "mse_mean": 0.152668005380532,
+          "mae_mean": 0.2607658976086451
+        },
+        "NLinear": {
+          "mse_mean": 0.1630469512625019,
+          "mae_mean": 0.26872684074095265
+        },
+        "RLinear": {
+          "mse_mean": 0.17518669269153408,
+          "mae_mean": 0.2801766506908798
+        },
+        "DLinear": {
+          "mse_mean": 0.1638182584636951,
+          "mae_mean": 0.28178250016874695
+        },
+        "FITSLinear": {
+          "mse_mean": 0.16667130311391465,
+          "mae_mean": 0.27943020835098975
+        },
+        "MixLinear_Fixed": {
+          "mse_mean": 0.17356395702465277,
+          "mae_mean": 0.2860431126801896
+        },
+        "MixLinear_FrozenTable": {
+          "mse_mean": 0.17539677367701956,
+          "mae_mean": 0.2873651011303398
+        },
+        "MixLinear_FrozenCompact": {
+          "mse_mean": 0.17431655634224325,
+          "mae_mean": 0.2871369068661977
+        },
+        "MixLinear_Ramp": {
+          "mse_mean": 0.17534224795082332,
+          "mae_mean": 0.28739262337162946
+        },
+        "MixLinear_JointTable": {
+          "mse_mean": 0.17263583516292264,
+          "mae_mean": 0.28408619181377426
+        },
+        "MixLinear_JointCompact": {
+          "mse_mean": 0.17148460612215755,
+          "mae_mean": 0.28380685765200475
+        },
+        "MixLinear_ValSelected": {
+          "mse_mean": 0.17215889761640657,
+          "mae_mean": 0.28392091807097136
+        }
+      }
+    },
+    "ECL": {
+      "horizons": {
+        "48": {
+          "seeds": [
+            2023
+          ],
+          "methods": {
+            "RepeatLast": {
+              "mse_mean": 1.5426964149012543,
+              "mse_std": 0.0,
+              "mae_mean": 0.9249298913050189,
+              "mae_std": 0.0,
+              "params": {
+                "numel": 0,
+                "real_scalars": 0,
+                "weight_bytes": 0
+              }
+            },
+            "SeasonalNaive": {
+              "mse_mean": 0.28078188412294397,
+              "mse_std": 0.0,
+              "mae_mean": 0.29827276710140577,
+              "mae_std": 0.0,
+              "params": {
+                "numel": 0,
+                "real_scalars": 0,
+                "weight_bytes": 0
+              }
+            },
+            "NLinear": {
+              "mse_mean": 0.13556371850839433,
+              "mse_std": 0.0,
+              "mae_mean": 0.24006558837891,
+              "mae_std": 0.0,
+              "params": {
+                "numel": 16176,
+                "real_scalars": 16176,
+                "weight_bytes": 64704
+              }
+            },
+            "RLinear": {
+              "mse_mean": 0.13095995582504236,
+              "mse_std": 0.0,
+              "mae_mean": 0.23325877580249973,
+              "mae_std": 0.0,
+              "params": {
+                "numel": 16818,
+                "real_scalars": 16818,
+                "weight_bytes": 67272
+              }
+            },
+            "DLinear": {
+              "mse_mean": 0.13269905888199893,
+              "mse_std": 0.0,
+              "mae_mean": 0.23648434322748418,
+              "mae_std": 0.0,
+              "params": {
+                "numel": 32352,
+                "real_scalars": 32352,
+                "weight_bytes": 129408
+              }
+            },
+            "FITSLinear": {
+              "mse_mean": 0.26066464536749384,
+              "mse_std": 0.0,
+              "mae_mean": 0.37784303244320755,
+              "mae_std": 0.0,
+              "params": {
+                "numel": 675,
+                "real_scalars": 1350,
+                "weight_bytes": 5400
+              }
+            },
+            "MixLinear_Fixed": {
+              "mse_mean": 0.15779740511443827,
+              "mse_std": 0.0,
+              "mae_mean": 0.25172554060975144,
+              "mae_std": 0.0,
+              "params": {
+                "numel": 47,
+                "real_scalars": 53,
+                "weight_bytes": 212
+              }
+            },
+            "MixLinear_FrozenTable": {
+              "mse_mean": 0.15663299471244285,
+              "mse_std": 0.0,
+              "mae_mean": 0.250890606718841,
+              "mae_std": 0.0,
+              "params": {
+                "numel": 1331,
+                "real_scalars": 1337,
+                "weight_bytes": 5348
+              }
+            },
+            "MixLinear_FrozenCompact": {
+              "mse_mean": 0.1568624287315041,
+              "mse_std": 0.0,
+              "mae_mean": 0.2512180588398118,
+              "mae_std": 0.0,
+              "params": {
+                "numel": 372,
+                "real_scalars": 378,
+                "weight_bytes": 1512
+              }
+            },
+            "MixLinear_Ramp": {
+              "mse_mean": 0.15670349033860193,
+              "mse_std": 0.0,
+              "mae_mean": 0.2510053467690208,
+              "mae_std": 0.0,
+              "params": {
+                "numel": 689,
+                "real_scalars": 695,
+                "weight_bytes": 2780
+              }
+            },
+            "MixLinear_JointTable": {
+              "mse_mean": 0.15265364796485026,
+              "mse_std": 0.0,
+              "mae_mean": 0.2465509990142594,
+              "mae_std": 0.0,
+              "params": {
+                "numel": 1331,
+                "real_scalars": 1337,
+                "weight_bytes": 5348
+              }
+            },
+            "MixLinear_JointCompact": {
+              "mse_mean": 0.152902499186778,
+              "mse_std": 0.0,
+              "mae_mean": 0.24691632040436393,
+              "mae_std": 0.0,
+              "params": {
+                "numel": 372,
+                "real_scalars": 378,
+                "weight_bytes": 1512
+              }
+            },
+            "MixLinear_ValSelected": {
+              "mse_mean": 0.15265364796485026,
+              "mse_std": 0.0,
+              "mae_mean": 0.2465509990142594,
+              "mae_std": 0.0,
+              "params": {
+                "numel": 1331,
+                "real_scalars": 1337,
+                "weight_bytes": 5348
+              }
+            }
+          }
+        },
+        "96": {
+          "seeds": [
+            2023
+          ],
+          "methods": {
+            "RepeatLast": {
+              "mse_mean": 1.5878367828238016,
+              "mse_std": 0.0,
+              "mae_mean": 0.9454555140073412,
+              "mae_std": 0.0,
+              "params": {
+                "numel": 0,
+                "real_scalars": 0,
+                "weight_bytes": 0
+              }
+            },
+            "SeasonalNaive": {
+              "mse_mean": 0.3210950399494667,
+              "mse_std": 0.0,
+              "mae_mean": 0.32576864213483364,
+              "mae_std": 0.0,
+              "params": {
+                "numel": 0,
+                "real_scalars": 0,
+                "weight_bytes": 0
+              }
+            },
+            "NLinear": {
+              "mse_mean": 0.14941749714682165,
+              "mse_std": 0.0,
+              "mae_mean": 0.250513110213466,
+              "mae_std": 0.0,
+              "params": {
+                "numel": 32352,
+                "real_scalars": 32352,
+                "weight_bytes": 129408
+              }
+            },
+            "RLinear": {
+              "mse_mean": 0.1478834117959757,
+              "mse_std": 0.0,
+              "mae_mean": 0.24905137463038843,
+              "mae_std": 0.0,
+              "params": {
+                "numel": 32994,
+                "real_scalars": 32994,
+                "weight_bytes": 131976
+              }
+            },
+            "DLinear": {
+              "mse_mean": 0.15197515816667304,
+              "mse_std": 0.0,
+              "mae_mean": 0.25766302090972415,
+              "mae_std": 0.0,
+              "params": {
+                "numel": 64704,
+                "real_scalars": 64704,
+                "weight_bytes": 258816
+              }
+            },
+            "FITSLinear": {
+              "mse_mean": 0.27194772050330346,
+              "mse_std": 0.0,
+              "mae_mean": 0.3845659338855676,
+              "mae_std": 0.0,
+              "params": {
+                "numel": 980,
+                "real_scalars": 1960,
+                "weight_bytes": 7840
+              }
+            },
+            "MixLinear_Fixed": {
+              "mse_mean": 0.17151344192948967,
+              "mse_std": 0.0,
+              "mae_mean": 0.26212016478544936,
+              "mae_std": 0.0,
+              "params": {
+                "numel": 51,
+                "real_scalars": 61,
+                "weight_bytes": 244
+              }
+            },
+            "MixLinear_FrozenTable": {
+              "mse_mean": 0.1696550997094919,
+              "mse_std": 0.0,
+              "mae_mean": 0.26093508184192055,
+              "mae_std": 0.0,
+              "params": {
+                "numel": 1335,
+                "real_scalars": 1345,
+                "weight_bytes": 5380
+              }
+            },
+            "MixLinear_FrozenCompact": {
+              "mse_mean": 0.17063395461827324,
+              "mse_std": 0.0,
+              "mae_mean": 0.26181098060610314,
+              "mae_std": 0.0,
+              "params": {
+                "numel": 376,
+                "real_scalars": 386,
+                "weight_bytes": 1544
+              }
+            },
+            "MixLinear_Ramp": {
+              "mse_mean": 0.1705497932349276,
+              "mse_std": 0.0,
+              "mae_mean": 0.26186333133312006,
+              "mae_std": 0.0,
+              "params": {
+                "numel": 693,
+                "real_scalars": 703,
+                "weight_bytes": 2812
+              }
+            },
+            "MixLinear_JointTable": {
+              "mse_mean": 0.16944876245015478,
+              "mse_std": 0.0,
+              "mae_mean": 0.26111976424172945,
+              "mae_std": 0.0,
+              "params": {
+                "numel": 1335,
+                "real_scalars": 1345,
+                "weight_bytes": 5380
+              }
+            },
+            "MixLinear_JointCompact": {
+              "mse_mean": 0.17042694365610328,
+              "mse_std": 0.0,
+              "mae_mean": 0.26186038616693774,
+              "mae_std": 0.0,
+              "params": {
+                "numel": 376,
+                "real_scalars": 386,
+                "weight_bytes": 1544
+              }
+            },
+            "MixLinear_ValSelected": {
+              "mse_mean": 0.16944876245015478,
+              "mse_std": 0.0,
+              "mae_mean": 0.26111976424172945,
+              "mae_std": 0.0,
+              "params": {
+                "numel": 1335,
+                "real_scalars": 1345,
+                "weight_bytes": 5380
+              }
+            }
+          }
+        },
+        "192": {
+          "seeds": [
+            2023
+          ],
+          "methods": {
+            "RepeatLast": {
+              "mse_mean": 1.5961736350376354,
+              "mse_std": 0.0,
+              "mae_mean": 0.9507093725769903,
+              "mae_std": 0.0,
+              "params": {
+                "numel": 0,
+                "real_scalars": 0,
+                "weight_bytes": 0
+              }
+            },
+            "SeasonalNaive": {
+              "mse_mean": 0.30431957089747563,
+              "mse_std": 0.0,
+              "mae_mean": 0.32374135824611616,
+              "mae_std": 0.0,
+              "params": {
+                "numel": 0,
+                "real_scalars": 0,
+                "weight_bytes": 0
+              }
+            },
+            "NLinear": {
+              "mse_mean": 0.1647724464234537,
+              "mse_std": 0.0,
+              "mae_mean": 0.2645881603652281,
+              "mae_std": 0.0,
+              "params": {
+                "numel": 64704,
+                "real_scalars": 64704,
+                "weight_bytes": 258816
+              }
+            },
+            "RLinear": {
+              "mse_mean": 0.1626793321239869,
+              "mse_std": 0.0,
+              "mae_mean": 0.2622500597696025,
+              "mae_std": 0.0,
+              "params": {
+                "numel": 65346,
+                "real_scalars": 65346,
+                "weight_bytes": 261384
+              }
+            },
+            "DLinear": {
+              "mse_mean": 0.16453747417676376,
+              "mse_std": 0.0,
+              "mae_mean": 0.266706827335615,
+              "mae_std": 0.0,
+              "params": {
+                "numel": 129408,
+                "real_scalars": 129408,
+                "weight_bytes": 517632
+              }
+            },
+            "FITSLinear": {
+              "mse_mean": 0.2026466403935177,
+              "mse_std": 0.0,
+              "mae_mean": 0.3119358321245836,
+              "mae_std": 0.0,
+              "params": {
+                "numel": 1768,
+                "real_scalars": 3536,
+                "weight_bytes": 14144
+              }
+            },
+            "MixLinear_Fixed": {
+              "mse_mean": 0.1779884828338933,
+              "mse_std": 0.0,
+              "mae_mean": 0.269522879529357,
+              "mae_std": 0.0,
+              "params": {
+                "numel": 67,
+                "real_scalars": 85,
+                "weight_bytes": 340
+              }
+            },
+            "MixLinear_FrozenTable": {
+              "mse_mean": 0.17691764446861694,
+              "mse_std": 0.0,
+              "mae_mean": 0.26827381620624635,
+              "mae_std": 0.0,
+              "params": {
+                "numel": 1351,
+                "real_scalars": 1369,
+                "weight_bytes": 5476
+              }
+            },
+            "MixLinear_FrozenCompact": {
+              "mse_mean": 0.1772299115272455,
+              "mse_std": 0.0,
+              "mae_mean": 0.26827317451511334,
+              "mae_std": 0.0,
+              "params": {
+                "numel": 392,
+                "real_scalars": 410,
+                "weight_bytes": 1640
+              }
+            },
+            "MixLinear_Ramp": {
+              "mse_mean": 0.17733363218091514,
+              "mse_std": 0.0,
+              "mae_mean": 0.268904885314576,
+              "mae_std": 0.0,
+              "params": {
+                "numel": 709,
+                "real_scalars": 727,
+                "weight_bytes": 2908
+              }
+            },
+            "MixLinear_JointTable": {
+              "mse_mean": 0.17639187785171445,
+              "mse_std": 0.0,
+              "mae_mean": 0.267642132671136,
+              "mae_std": 0.0,
+              "params": {
+                "numel": 1351,
+                "real_scalars": 1369,
+                "weight_bytes": 5476
+              }
+            },
+            "MixLinear_JointCompact": {
+              "mse_mean": 0.17678344762070058,
+              "mse_std": 0.0,
+              "mae_mean": 0.2677704817324181,
+              "mae_std": 0.0,
+              "params": {
+                "numel": 392,
+                "real_scalars": 410,
+                "weight_bytes": 1640
+              }
+            },
+            "MixLinear_ValSelected": {
+              "mse_mean": 0.17639187785171445,
+              "mse_std": 0.0,
+              "mae_mean": 0.267642132671136,
+              "mae_std": 0.0,
+              "params": {
+                "numel": 1351,
+                "real_scalars": 1369,
+                "weight_bytes": 5476
+              }
+            }
+          }
+        },
+        "336": {
+          "seeds": [
+            2023
+          ],
+          "methods": {
+            "RepeatLast": {
+              "mse_mean": 1.6178496656628394,
+              "mse_std": 0.0,
+              "mae_mean": 0.961323356011636,
+              "mae_std": 0.0,
+              "params": {
+                "numel": 0,
+                "real_scalars": 0,
+                "weight_bytes": 0
+              }
+            },
+            "SeasonalNaive": {
+              "mse_mean": 0.32730828284332153,
+              "mse_std": 0.0,
+              "mae_mean": 0.342686790272436,
+              "mae_std": 0.0,
+              "params": {
+                "numel": 0,
+                "real_scalars": 0,
+                "weight_bytes": 0
+              }
+            },
+            "NLinear": {
+              "mse_mean": 0.18434480297367054,
+              "mse_std": 0.0,
+              "mae_mean": 0.283827860780207,
+              "mae_std": 0.0,
+              "params": {
+                "numel": 113232,
+                "real_scalars": 113232,
+                "weight_bytes": 452928
+              }
+            },
+            "RLinear": {
+              "mse_mean": 0.1821565068778635,
+              "mse_std": 0.0,
+              "mae_mean": 0.2812273362581243,
+              "mae_std": 0.0,
+              "params": {
+                "numel": 113874,
+                "real_scalars": 113874,
+                "weight_bytes": 455496
+              }
+            },
+            "DLinear": {
+              "mse_mean": 0.1832350941094428,
+              "mse_std": 0.0,
+              "mae_mean": 0.2893802047166506,
+              "mae_std": 0.0,
+              "params": {
+                "numel": 226464,
+                "real_scalars": 226464,
+                "weight_bytes": 905856
+              }
+            },
+            "FITSLinear": {
+              "mse_mean": 0.21725244967248913,
+              "mse_std": 0.0,
+              "mae_mean": 0.3244474009594825,
+              "mae_std": 0.0,
+              "params": {
+                "numel": 3612,
+                "real_scalars": 7224,
+                "weight_bytes": 28896
+              }
+            },
+            "MixLinear_Fixed": {
+              "mse_mean": 0.19066115971309056,
+              "mse_std": 0.0,
+              "mae_mean": 0.2813805402901214,
+              "mae_std": 0.0,
+              "params": {
+                "numel": 87,
+                "real_scalars": 117,
+                "weight_bytes": 468
+              }
+            },
+            "MixLinear_FrozenTable": {
+              "mse_mean": 0.18851343181124475,
+              "mse_std": 0.0,
+              "mae_mean": 0.280610413934409,
+              "mae_std": 0.0,
+              "params": {
+                "numel": 1371,
+                "real_scalars": 1401,
+                "weight_bytes": 5604
+              }
+            },
+            "MixLinear_FrozenCompact": {
+              "mse_mean": 0.18891640240058125,
+              "mse_std": 0.0,
+              "mae_mean": 0.2809669034110147,
+              "mae_std": 0.0,
+              "params": {
+                "numel": 412,
+                "real_scalars": 442,
+                "weight_bytes": 1768
+              }
+            },
+            "MixLinear_Ramp": {
+              "mse_mean": 0.18887297705080167,
+              "mse_std": 0.0,
+              "mae_mean": 0.280856343418498,
+              "mae_std": 0.0,
+              "params": {
+                "numel": 729,
+                "real_scalars": 759,
+                "weight_bytes": 3036
+              }
+            },
+            "MixLinear_JointTable": {
+              "mse_mean": 0.18705870433485677,
+              "mse_std": 0.0,
+              "mae_mean": 0.2785047510688064,
+              "mae_std": 0.0,
+              "params": {
+                "numel": 1371,
+                "real_scalars": 1401,
+                "weight_bytes": 5604
+              }
+            },
+            "MixLinear_JointCompact": {
+              "mse_mean": 0.18755293991387534,
+              "mse_std": 0.0,
+              "mae_mean": 0.279373659830389,
+              "mae_std": 0.0,
+              "params": {
+                "numel": 412,
+                "real_scalars": 442,
+                "weight_bytes": 1768
+              }
+            },
+            "MixLinear_ValSelected": {
+              "mse_mean": 0.18705870433485677,
+              "mse_std": 0.0,
+              "mae_mean": 0.2785047510688064,
+              "mae_std": 0.0,
+              "params": {
+                "numel": 1371,
+                "real_scalars": 1401,
+                "weight_bytes": 5604
+              }
+            }
+          }
+        }
+      },
+      "avg_4h": {
+        "RepeatLast": {
+          "mse_mean": 1.5861391246063825,
+          "mae_mean": 0.9456045334752465
+        },
+        "SeasonalNaive": {
+          "mse_mean": 0.30837619445330194,
+          "mae_mean": 0.3226173894386979
+        },
+        "NLinear": {
+          "mse_mean": 0.15852461626308503,
+          "mae_mean": 0.2597486799344528
+        },
+        "RLinear": {
+          "mse_mean": 0.15591980165571712,
+          "mae_mean": 0.25644688661515375
+        },
+        "DLinear": {
+          "mse_mean": 0.15811169633371963,
+          "mae_mean": 0.26255859904736845
+        },
+        "FITSLinear": {
+          "mse_mean": 0.23812786398420102,
+          "mae_mean": 0.3496980498532103
+        },
+        "MixLinear_Fixed": {
+          "mse_mean": 0.17449012239772793,
+          "mae_mean": 0.26618728130366975
+        },
+        "MixLinear_FrozenTable": {
+          "mse_mean": 0.1729297926754491,
+          "mae_mean": 0.2651774796753542
+        },
+        "MixLinear_FrozenCompact": {
+          "mse_mean": 0.17341067431940102,
+          "mae_mean": 0.2655672793430107
+        },
+        "MixLinear_Ramp": {
+          "mse_mean": 0.17336497320131158,
+          "mae_mean": 0.26565747670880374
+        },
+        "MixLinear_JointTable": {
+          "mse_mean": 0.17138824815039405,
+          "mae_mean": 0.2634544117489828
+        },
+        "MixLinear_JointCompact": {
+          "mse_mean": 0.1719164575943643,
+          "mae_mean": 0.2639802120335272
+        },
+        "MixLinear_ValSelected": {
+          "mse_mean": 0.17138824815039405,
+          "mae_mean": 0.2634544117489828
+        }
+      }
+    }
+  },
+  "overall": {}
+}

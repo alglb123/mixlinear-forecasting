@@ -28,3 +28,30 @@ python experiments/run_ecl.py --horizon 96 --seed 2023 --out rerun/ECL
 ```
 
 上游模型源码保留在 `upstream/`，作者仓库及版本见复现报告。
+
+
+---
+
+## 补充课程汇报实验与交付物索引
+
+在严格保持 `upstream/` 与上述全部已有归档结果目录只读不变的前提下，本项目补充了面向课程汇报的系统化零泄露实验体系（新增脚本位于 [`experiments/`](experiments/)，完整技术分析与 15 页 PPT 大纲见报告文档）：
+
+- **完整报告（Markdown / Word）**：[`课程汇报完整实验报告.md`](课程汇报完整实验报告.md) ｜ [`课程汇报完整实验报告.docx`](课程汇报完整实验报告.docx)
+- **高清可视化图表（300 DPI，共 9 张）**：[`results/figures/`](results/figures/)
+  - `fig01_7datasets_multi_horizon.png`：7 大数据集 × 4 步长（48/96/192/336）× 13 方法对比总览
+  - `fig02_attribution_ablation_ci.png`：9 组等预算归因消融与 1 周时间块 Bootstrap 95% 置信区间
+  - `fig03_gate_heatmaps_and_physics.png`：Weather 门控权重热力图及通道周期物理属性相关性检验
+  - `fig04_gate_granularity_pareto.png`：门控自由度（$0\text{–}96C$）Pareto 前沿与动态特征对照
+  - `fig05_five_routes_comparison.png`：门控、仿射 RevIN、可训练频谱路由、PSLoss、TimeAlign 横向对比
+  - `fig06_psloss_timealign_ablation.png`：PSLoss 梯度动态加权（GDW）及 TimeAlign 未来信息对齐消融
+  - `fig07_spectral_routing_frozen_vs_e2e.png`：冻结硬分流退化机制验证 vs 软残差与端到端软路由
+  - `fig08_protocol_and_alpha_sweep.png`：官方 $L=720$ 复现、切分边界对照及全局标量 $\alpha$ 扫描
+  - `fig09_qualitative_and_efficiency.png`：典型样本双支波形分解与 CPU 参数量/推理延迟权衡
+- **补充实验原始结果目录**：
+  - [`results/attribution_ablation/`](results/attribution_ablation/aggregate.json)：9 组严格等预算归因与块 Bootstrap CI（Weather / ETTh1 / ETTh2）
+  - [`results/multi_horizon_benchmark/`](results/multi_horizon_benchmark/leaderboard.json)：ETTh1 / ETTh2 / Weather × 4 步长 × 3 种子 × 13 方法榜单
+  - [`results/extended_datasets/`](results/extended_datasets/leaderboard.json)：ETTm1 / ETTm2 / Exchange（3 种子）与 ECL（s2023，互质训练步长）4 步长榜单
+  - [`results/psloss_ablation/`](results/psloss_ablation/aggregate.json) & [`results/timealign_ablation/`](results/timealign_ablation/aggregate.json)：PSLoss+GDW 与 TimeAlign 结构/对齐消融
+  - [`results/spectral_routing_trainable/`](results/spectral_routing_trainable/aggregate.json)：可训练频谱路由消融（3 种子全覆盖）
+  - [`results/diagnostics_extended/`](results/diagnostics_extended/)：门控粒度 Pareto 扫描、Weather/ECL 物理相关性（`gate_granularity_physics.json`）与单核 CPU 延迟基准（`cpu_benchmark.json`）
+- **自动化验证测试**：`.venv/bin/python experiments/test_revin_affine.py -v`（保护归档只读完整性）与 `.venv/bin/pytest experiments/test_supplementary_suite.py -v`（校验零泄露、代数等价、7 数据集几何与全 JSON 数值完整性）
