@@ -2,6 +2,8 @@
 
 人工智能课程项目：复现 MixLinear，并检验根据变量和预测距离学习时域/频域融合比例，能否改善预测。保留实验配置、训练日志、权重与结果，原始数据不随仓库分发。
 
+**首次阅读：** [项目全流程总结：研究设想、实验与结论](项目全流程总结.md)。
+
 ## 核心结果
 
 输入 336 步、预测 96 步，测试 MSE 越低越好。每行内部使用相同的时间切分。不同数据集的 MSE 不能直接比较。
@@ -16,8 +18,8 @@ ECL 的联合微调相对本地原版下降约 1.40%，但仍落后于同长度�
 
 ## 复查与运行
 
-- [基线复现、数据来源与运行方式](复现与实验计划.md)
-- [门控、联合微调与仿射归一化消融](改进实验结果.md)
+- [基线复现与训练记录](results/训练索引.md)；[数据下载脚本](experiments/download_datasets.py)
+- [门控与联合微调](results/改进门控/)；[仿射归一化消融](results/仿射归一化/)
 - [ECL 下载和对照口径](results/ECL/对照口径.md)；[ECL 实测结果](results/ECL/H96_s2023/comparison.json)
 - [频谱路由消融](results/MixLinear频谱路由/课堂说明.md)
 
@@ -27,7 +29,7 @@ ECL 的联合微调相对本地原版下降约 1.40%，但仍落后于同长度�
 python experiments/run_ecl.py --horizon 96 --seed 2023 --out rerun/ECL
 ```
 
-上游模型源码保留在 `upstream/`，作者仓库及版本见复现报告。
+上游模型源码保留在 `upstream/`，实验运行记录见 `results/`。
 
 
 ---
@@ -36,7 +38,7 @@ python experiments/run_ecl.py --horizon 96 --seed 2023 --out rerun/ECL
 
 在严格保持 `upstream/` 与上述全部已有归档结果目录只读不变的前提下，本项目补充了面向课程汇报的系统化零泄露实验体系（新增脚本位于 [`experiments/`](experiments/)，完整技术分析与 15 页 PPT 大纲见报告文档）：
 
-- **完整报告（Markdown / Word）**：[`课程汇报完整实验报告.md`](课程汇报完整实验报告.md) ｜ [`课程汇报完整实验报告.docx`](课程汇报完整实验报告.docx)
+- **[完整技术报告与 PPT 大纲](课程汇报完整实验报告.md)**；需要 Word 版时运行 `python experiments/export_docx_report.py`。
 - **高清可视化图表（300 DPI，共 9 张）**：[`results/figures/`](results/figures/)
   - `fig01_7datasets_multi_horizon.png`：7 大数据集 × 4 步长（48/96/192/336）× 13 方法对比总览
   - `fig02_attribution_ablation_ci.png`：9 组等预算归因消融与 1 周时间块 Bootstrap 95% 置信区间
